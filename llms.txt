@@ -1,0 +1,31 @@
+# postural.fit
+
+> postural.fit is a posture assessment app for physical therapists, chiropractors, osteopaths, Pilates instructors and personal trainers. It places anatomical points on posture photos automatically, lets the professional check them, and turns them into 30 posture angles, joint angles, heel (rearfoot) alignment, before-and-after comparisons and PDF reports. Client data stays on the device: no account, no cloud. Available free on Android (Google Play); iPhone and iPad coming soon. It is a documentation and education tool, not a medical device, and does not diagnose, treat or prevent any condition.
+
+Key facts:
+
+- Exams: Quick (side view only), 2, 3 or 4 views (front, right side, back, left side); joint angles from photos; heel alignment; focus areas on a body map rated 1 to 10.
+- Measures include the craniovertebral angle (CVA), head tilt and shift, shoulder height, pelvic tilt, Q-angle, trunk shifts and rearfoot angle (neutral, valgus or varus). Angles are 2D estimates based on points the professional checks.
+- Reports: PDF in English, Portuguese, Spanish, French, German, Italian, Dutch or Polish, with faces pixelated by default and backgrounds removed.
+- Privacy: clients sign photo consent on screen; landmark detection runs on the device; nothing is uploaded unless the user shares it.
+- Pricing: free for up to 3 clients with every exam type and reports; Pro adds unlimited clients and comparisons, trend charts and clinic branding, monthly or yearly (the yearly plan has a 14-day free trial).
+- University programme: physical therapy students and teachers get one year of Pro free with a personal code requested with their institution's email.
+
+## Pages
+
+- [Home](https://mjoselli.github.io/postural-fit/): features, screenshots, promo video and pricing
+- [Posture assessment guide](https://mjoselli.github.io/postural-fit/posture-assessment/): what photo-based posture assessment is, how to do it in the app, angles measured, photo tips and FAQ
+- [University programme](https://mjoselli.github.io/postural-fit/university/): one year of Pro for physical therapy students and teachers
+- [Privacy policy](https://mjoselli.github.io/postural-fit/privacy/)
+- [Support](https://mjoselli.github.io/postural-fit/support/)
+- [Google Play](https://play.google.com/store/apps/details?id=fit.postural.app)
+
+## Other languages
+
+- Português: [início](https://mjoselli.github.io/postural-fit/pt/), [avaliação postural](https://mjoselli.github.io/postural-fit/avaliacao-postural/), [universidades](https://mjoselli.github.io/postural-fit/universidades/)
+- Español: [inicio](https://mjoselli.github.io/postural-fit/es/), [evaluación postural](https://mjoselli.github.io/postural-fit/es/evaluacion-postural/), [universidades](https://mjoselli.github.io/postural-fit/es/universidades/)
+- Français: [accueil](https://mjoselli.github.io/postural-fit/fr/), [bilan postural](https://mjoselli.github.io/postural-fit/fr/bilan-postural/), [universités](https://mjoselli.github.io/postural-fit/fr/universites/)
+- Deutsch: [Startseite](https://mjoselli.github.io/postural-fit/de/), [Haltungsanalyse](https://mjoselli.github.io/postural-fit/de/haltungsanalyse/), [Hochschulen](https://mjoselli.github.io/postural-fit/de/hochschulen/)
+- Italiano: [home](https://mjoselli.github.io/postural-fit/it/), [valutazione posturale](https://mjoselli.github.io/postural-fit/it/valutazione-posturale/), [università](https://mjoselli.github.io/postural-fit/it/universita/)
+- Nederlands: [home](https://mjoselli.github.io/postural-fit/nl/), [houdingsanalyse](https://mjoselli.github.io/postural-fit/nl/houdingsanalyse/), [onderwijs](https://mjoselli.github.io/postural-fit/nl/onderwijs/)
+- Polski: [strona główna](https://mjoselli.github.io/postural-fit/pl/), [ocena postawy](https://mjoselli.github.io/postural-fit/pl/ocena-postawy/), [uczelnie](https://mjoselli.github.io/postural-fit/pl/uczelnie/)
