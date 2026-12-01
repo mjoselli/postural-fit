@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aplikacja do oceny postawy ze zdjęć dla fizjoterapeutów | postural.fit</title>
+<meta name="description" content="Oceniaj postawę na zdjęciach w telefonie: automatyczne punkty anatomiczne, 30 kątów (CVA, kąt Q, pochylenie miednicy), przed i po oraz raport PDF. Dla fizjoterapii, osteopatii, chiropraktyki i pilatesu. Za darmo na Androida.">
+<link rel="canonical" href="https://mjoselli.github.io/postural-fit/pl/ocena-postawy/">
+<link rel="alternate" hreflang="en" href="https://mjoselli.github.io/postural-fit/posture-assessment/">
+<link rel="alternate" hreflang="pt" href="https://mjoselli.github.io/postural-fit/avaliacao-postural/">
+<link rel="alternate" hreflang="es" href="https://mjoselli.github.io/postural-fit/es/evaluacion-postural/">
+<link rel="alternate" hreflang="fr" href="https://mjoselli.github.io/postural-fit/fr/bilan-postural/">
+<link rel="alternate" hreflang="de" href="https://mjoselli.github.io/postural-fit/de/haltungsanalyse/">
+<link rel="alternate" hreflang="it" href="https://mjoselli.github.io/postural-fit/it/valutazione-posturale/">
+<link rel="alternate" hreflang="nl" href="https://mjoselli.github.io/postural-fit/nl/houdingsanalyse/">
+<link rel="alternate" hreflang="pl" href="https://mjoselli.github.io/postural-fit/pl/ocena-postawy/">
+<link rel="alternate" hreflang="x-default" href="https://mjoselli.github.io/postural-fit/posture-assessment/">
+<meta name="theme-color" content="#0B1F2A">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Aplikacja do oceny postawy ze zdjęć | postural.fit">
+<meta property="og:description" content="Automatyczne punkty anatomiczne, 30 kątów postawy, przed i po oraz raport PDF. Za darmo na Androida.">
+<meta property="og:url" content="https://mjoselli.github.io/postural-fit/pl/ocena-postawy/">
+<meta property="og:image" content="https://mjoselli.github.io/postural-fit/shots/pl/01.jpg">
+<link rel="icon" href="../../icon.png">
+<link rel="apple-touch-icon" href="../../icon.png">
+<link rel="stylesheet" href="../../style.css">
+<style>
+  .hero h1 { max-width: 18ch; }
+  .hero .phones { display: flex; justify-content: center; gap: 20px; margin: 48px auto -120px; }
+  .hero .phones img { width: 240px; border-radius: 24px; box-shadow: 0 40px 100px rgba(0,0,0,.5); }
+  .hero .phones img + img { margin-top: 48px; }
+  @media (max-width: 560px) { .hero .phones img + img { display: none; } }
+  .prose { max-width: 46rem; }
+  .prose p { color: var(--muted); margin-bottom: 14px; }
+  ol.steps { list-style: none; counter-reset: s; padding: 0; display: grid; gap: 18px; max-width: 46rem; }
+  ol.steps li { counter-increment: s; display: grid; grid-template-columns: 40px 1fr; gap: 14px; }
+  ol.steps li::before { content: counter(s); width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center;
+    background: var(--teal); color: #fff; font-weight: 800; }
+  ol.steps p { color: var(--muted); }
+  .table-wrap { overflow-x: auto; max-width: 52rem; }
+  table { border-collapse: collapse; width: 100%; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; font-size: .97rem; }
+  th, td { text-align: left; padding: 12px 16px; border-top: 1px solid var(--line); vertical-align: top; }
+  th { background: rgba(45,212,191,.12); font-weight: 700; border-top: 0; }
+  td:first-child { font-weight: 600; }
+  td { color: var(--muted); } td:first-child { color: var(--text); }
+  ul.check { list-style: none; padding: 0; display: grid; gap: 10px; max-width: 46rem; }
+  ul.check li { padding-left: 28px; position: relative; color: var(--muted); }
+  ul.check li::before { content: "✓"; position: absolute; left: 4px; color: var(--teal); font-weight: 800; }
+  .faq { max-width: 46rem; display: grid; gap: 10px; }
+  .faq details { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 16px 20px; }
+  .faq summary { font-weight: 700; cursor: pointer; }
+  .faq details p { color: var(--muted); margin-top: 10px; }
+  .gallery.six { grid-auto-columns: 200px; }
+  .cta-band { text-align: center; }
+  .cta-band .cta { margin-top: 20px; }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "postural.fit",
+  "operatingSystem": "Android",
+  "applicationCategory": "HealthApplication",
+  "inLanguage": "pl",
+  "description": "Automatyczne punkty anatomiczne, 30 kątów postawy, przed i po oraz raport PDF. Za darmo na Androida.",
+  "url": "https://mjoselli.github.io/postural-fit/pl/ocena-postawy/",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=fit.postural.app",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "PLN"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Czy postural.fit stawia diagnozę?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nie. Aplikacja mierzy kąty na podstawie punktów, które specjalista sprawdza na zdjęciu, i porządkuje dokumentację. Interpretacja kliniczna i każda decyzja o leczeniu należą do specjalisty. To nie jest wyrób medyczny."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Czy kąty są dokładne?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "To szacunki 2D zależne od ustawienia aparatu, postawy klienta i sprawdzonych punktów. Dlatego aplikacja prowadzi przez wykonanie zdjęć i pokazuje, kiedy zmiana między badaniami mieści się w błędzie pomiaru (około 5° dla głowy i szyi oraz 3° dla pozostałych kątów)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Czy potrzebuję markerów naklejanych na skórę?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nie jest to konieczne. Aplikacja automatycznie umieszcza punkty anatomiczne na zdjęciu, a Ty przeciągasz każdy na właściwe miejsce. Jeśli już używasz markerów, pomagają sprawdzić punkty."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Czy działa bez internetu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tak. Wykrywanie punktów działa w telefonie, a klienci, zdjęcia i badania pozostają na urządzeniu. Bez konta i bez chmury."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Ile to kosztuje?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Wersja darmowa obejmuje wszystkie typy badań, kąty, kąty stawowe ze zdjęć i raport PDF, dla maksymalnie 3 klientów. Pro odblokowuje nielimitowanych klientów i porównania, wykresy trendu oraz raporty z logo gabinetu, za 11,99 zł miesięcznie lub 79,99 zł rocznie, z 14-dniowym okresem próbnym w planie rocznym."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Czy jest wersja na iPhone'a?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Wersja na iPhone'a i iPada wkrótce pojawi się w App Store. Obecnie aplikacja jest dostępna na Androida w Google Play."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="../../pl/"><img src="../../mark.png" alt=""><span>postural<b>.</b>fit</span></a>
+      <div class="links"><a href="#how">Jak to zrobić</a><a href="#angles">Kąty</a><a href="#pricing">Ceny</a><a href="#faq">Pytania</a></div>
+      <details class="lang"><summary aria-label="Language">🌐 PL</summary><div><a href="../../posture-assessment/" hreflang="en" lang="en">English</a><a href="../../avaliacao-postural/" hreflang="pt" lang="pt">Português</a><a href="../../es/evaluacion-postural/" hreflang="es" lang="es">Español</a><a href="../../fr/bilan-postural/" hreflang="fr" lang="fr">Français</a><a href="../../de/haltungsanalyse/" hreflang="de" lang="de">Deutsch</a><a href="../../it/valutazione-posturale/" hreflang="it" lang="it">Italiano</a><a href="../../nl/houdingsanalyse/" hreflang="nl" lang="nl">Nederlands</a><a href="../../pl/ocena-postawy/" hreflang="pl" lang="pl" aria-current="page">Polski</a></div></details>
+    </nav>
+    <h1>Aplikacja do <em>oceny postawy</em> ze zdjęć</h1>
+    <p class="lead">Zrób zdjęcie klientowi, sprawdź automatycznie rozmieszczone punkty anatomiczne i otrzymaj kąty postawy, porównanie przed i po oraz raport PDF w telefonie. Dla fizjoterapeutów, osteopatów, chiropraktyków, instruktorów pilatesu i trenerów personalnych.</p>
+    <a class="cta" href="https://play.google.com/store/apps/details?id=fit.postural.app&amp;hl=pl&amp;referrer=utm_source%3Dsite%26utm_medium%3Dguide_pl">Pobierz za darmo z Google Play</a>
+    <p class="note">Android · iPhone wkrótce · Bez konta, bez chmury</p>
+    <div class="phones">
+      <img src="../../shots/pl/01.jpg" alt="Zdjęcia postawy w sekundy" width="240" height="427">
+      <img src="../../shots/pl/05.jpg" alt="Przed i po, obok siebie" width="240" height="427">
+    </div>
+  </div>
+</header>
+<div class="spacer"></div>
+
+<section id="what">
+  <div class="wrap prose">
+    <h2>Czym jest ocena postawy na podstawie zdjęć</h2>
+    <p>Ocena postawy na podstawie zdjęć, nazywana też fotogrametrią, rejestruje klienta w standardowych widokach (z przodu, z boku i z tyłu) i mierzy kąty między punktami anatomicznymi, takimi jak skrawek ucha, wyrostek barkowy, kolec biodrowy przedni górny (SIAS) i kostka. W porównaniu z oceną na oko przed planszą posturograficzną pozostawia dokumentację, którą można zmierzyć, przechowywać i porównać przy kolejnej ocenie.</p>
+    <p>Wykonywana na papierze, z linijką i kątomierzem na zdjęciu, fotogrametria zajmuje czas. postural.fit robi to w telefonie: rozmieszcza punkty automatycznie, pozwala sprawdzić każdy z nich i od razu oblicza kąty.</p>
+    <p>Pamiętaj o ograniczeniach: zdjęcie to rzut 2D, a wynik zależy od ustawienia aparatu, postawy klienta w danej chwili i zaznaczonych punktów. Kąty wspierają rozumowanie kliniczne i dokumentację; nie zastępują badania fizykalnego i nie stanowią diagnozy.</p>
+  </div>
+</section>
+
+<section id="how" style="padding-top:0">
+  <div class="wrap">
+    <h2>Jak przeprowadzić ocenę postawy w postural.fit</h2>
+    <p class="sub">Ocena w 4 widokach trwa kilka minut.</p>
+    <ol class="steps">
+      <li><div><h3>Dodaj klienta i jego zgodę</h3><p>Imię i nazwisko oraz opcjonalnie płeć, wzrost i wagę. Klient podpisuje zgodę na zdjęcia na ekranie, a jest ona odnotowana w raporcie.</p></div></li>
+      <li><div><h3>Wybierz badanie i zrób zdjęcia</h3><p>Szybkie (tylko z boku), w 2, 3 lub 4 widokach, a także kąty stawowe, ustawienie pięty i mapa obszarów uwagi. Migawka czeka, aż telefon będzie wypoziomowany, a każde zdjęcie zapisuje się od razu.</p></div></li>
+      <li><div><h3>Sprawdź punkty anatomiczne</h3><p>Punkty są rozmieszczane automatycznie. Przeciągnij, aby je poprawić; pomarańczowe punkty to wartości szacunkowe do sprawdzenia. W widoku z tyłu kręgosłup obejmuje odcinek od C7 do L3.</p></div></li>
+      <li><div><h3>Odczytaj kąty i utwórz raport</h3><p>Podsumowanie wyróżnia kąty powyżej ustawionych przez Ciebie progów. Raport PDF zawiera opisane zdjęcia z rozmytymi twarzami.</p></div></li>
+      <li><div><h3>Oceń ponownie i porównaj</h3><p>Ustaw dwa badania obok siebie, aby pokazać przed i po, lub śledź od 3 do 6 badań na wykresach.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="gallery six">
+      <img src="../../shots/pl/01.jpg" alt="Zdjęcia postawy w sekundy" loading="lazy">
+      <img src="../../shots/pl/02.jpg" alt="30 kątów z gotowymi wyróżnieniami" loading="lazy">
+      <img src="../../shots/pl/03.jpg" alt="Ustawienie pięty" loading="lazy">
+      <img src="../../shots/pl/05.jpg" alt="Przed i po, obok siebie" loading="lazy">
+      <img src="../../shots/pl/06.jpg" alt="Raporty PDF z Twoją marką" loading="lazy">
+      <img src="../../shots/pl/08.jpg" alt="Prywatność z założenia" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2>Więcej w aplikacji</h2>
+    <div class="features">
+      <div class="card"><div class="ico">🦴</div><h3>Kąty stawowe ze zdjęć</h3>
+        <p>Bark, łokieć, nadgarstek, biodro, kolano, staw skokowy, odcinek szyjny i tułów. Aplikacja odnajduje staw, a każdy ruch pokazuje zakres normy jako punkt odniesienia.</p></div>
+      <div class="card"><div class="ico">🖼️</div><h3>Czyste zdjęcia</h3>
+        <p>Tło jest domyślnie usuwane, więc na raportach i udostępnianych obrazach widać tylko osobę. Udostępniaj opisane zdjęcia jako JPG do notatek lub prezentacji.</p></div>
+      <div class="card"><div class="ico">↔️</div><h3>Przed i po</h3>
+        <p>Porównaj dwa badania obok siebie, śledź od 3 do 6 badań na wykresach (Pro) i udostępnij obraz przed i po na Instagram z rozmytymi twarzami.</p></div>
+      <div class="card"><div class="ico">📝</div><h3>Twoje notatki, Twój język</h3>
+        <p>Dodawaj notatki do każdego raportu. Raport może być w innym języku niż aplikacja, a wzrost i waga w jednostkach metrycznych lub imperialnych.</p></div>
+      <div class="card"><div class="ico">👥</div><h3>Klienci w jednym miejscu</h3>
+        <p>Każdy klient ma swoje badania, raporty i postępy w jednym miejscu, z wyszukiwaniem. Niedokończone badania wznawiają się tam, gdzie zostały przerwane, a szybkie badanie nie wymaga nawet klienta.</p></div>
+      <div class="card"><div class="ico">🧭</div><h3>Przewodniki na każdym ekranie</h3>
+        <p>Krótkie przewodniki objaśniają każdy ekran za pierwszym razem, a lista kontrolna zdjęć obejmuje odległość, wysokość aparatu, strój i światło.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="angles">
+  <div class="wrap">
+    <h2>Kąty i pomiary oceny</h2>
+    <p class="sub">30 kątów postawy w widokach z przodu, z boku i z tyłu, a także kąty stawowe i tyłostopie.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Pomiar</th><th>Co pokazuje</th></tr></thead>
+        <tbody>
+          <tr><td>Kąt czaszkowo-kręgowy (CVA)</td><td>Położenie głowy względem C7 w widoku z boku; mniejsza wartość oznacza głowę bardziej wysuniętą do przodu.</td></tr>
+          <tr><td>Pochylenie i przesunięcie głowy</td><td>Ustawienie oczu i głowy względem linii środkowej, z przodu i z tyłu.</td></tr>
+          <tr><td>Wysokość barków</td><td>Różnica wysokości między wyrostkami barkowymi.</td></tr>
+          <tr><td>Pochylenie miednicy</td><td>Ustawienie kolców SIAS z przodu oraz relacja SIAS do SIPS z boku.</td></tr>
+          <tr><td>Kąt Q</td><td>Kąt między linią SIAS–rzepka a linią rzepka–guzowatość piszczeli, dla każdego kolana.</td></tr>
+          <tr><td>Przesunięcia tułowia</td><td>Przesunięcie górnej i środkowej części tułowia względem miednicy w widoku z tyłu.</td></tr>
+          <tr><td>Tyłostopie</td><td>Kąt pięty każdej stopy, klasyfikowany jako neutralny, koślawy lub szpotawy.</td></tr>
+          <tr><td>Kąty stawowe ze zdjęć</td><td>Bark, łokieć, nadgarstek, biodro, kolano, staw skokowy, odcinek szyjny i tułów, z zakresem ruchu.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="sub" style="margin-top:16px;font-size:.92rem">Progi, powyżej których kąt jest wyróżniany, mają wartości referencyjne i możesz je zmienić w Ustawieniach, w każdej wersji.</p>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2>Wskazówki do zdjęć do oceny postawy</h2>
+    <p class="sub">Dobry wynik zaczyna się od zdjęcia.</p>
+    <ul class="check">
+      <li>Około 3 m między aparatem a klientem. Zaznacz na podłodze miejsce aparatu i klienta.</li>
+      <li>Aparat na wysokości połowy tułowia, najlepiej na statywie, równolegle do ściany za klientem i na jego środku.</li>
+      <li>Stopy na szerokość bioder, skierowane do przodu, ręce swobodnie wzdłuż ciała, wzrok przed siebie. Nie poprawiaj postawy.</li>
+      <li>Krótkie spodenki i obcisła koszulka lub top, aby barki, talia, biodra i kolana były widoczne. Włosy z dala od uszu i szyi.</li>
+      <li>Gładka ściana i równomierne światło. Unikaj mocnego światła z okna za klientem.</li>
+      <li>Przy kolejnych ocenach to samo pomieszczenie, ustawienie i strój, aby porównanie pokazywało klienta, a nie ustawienie.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="privacy">
+      <h2>Prywatność i <span class="hl">RODO</span></h2>
+      <p>Klienci, zdjęcia i badania pozostają tylko w Twoim telefonie. Bez konta i bez chmury. Zgoda na zdjęcia jest zapisywana, a twarze są rozmywane w raportach i udostępnianych obrazach.</p>
+      <div class="pills"><span>Bez konta</span><span>Bez chmury</span><span>Podpisana zgoda</span><span>Rozmyte twarze</span><span>Działa offline</span></div>
+      <p style="margin-top:20px"><a href="../../privacy/" style="color:var(--lime)">Przeczytaj politykę prywatności (po angielsku) →</a></p>
+    </div>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="wrap center">
+    <h2>Zacznij za darmo</h2>
+    <p class="sub">Wersja darmowa wykonuje już pełną ocenę postawy. Pro znosi limity i dodaje Twoją markę.</p>
+    <div class="plans">
+      <div class="plan">
+        <h3>Darmowa</h3>
+        <div class="price">0 zł</div>
+        <ul>
+          <li>Do 3 klientów</li>
+          <li>Wszystkie typy badań, kąty ze zdjęć i kąty stawowe</li>
+          <li>Własne progi</li>
+          <li>Raporty PDF</li>
+          <li>Jedno porównanie na klienta</li>
+        </ul>
+      </div>
+      <div class="plan pro">
+        <h3>Pro</h3>
+        <div class="price">11,99 zł <small>/ mies.</small></div>
+        <p style="color:var(--muted)">lub 79,99 zł / rok, z 14-dniowym okresem próbnym</p>
+        <ul>
+          <li>Nielimitowani klienci</li>
+          <li>Nielimitowane porównania</li>
+          <li>Trend 3–6 badań na wykresach</li>
+          <li>Nazwa i logo Twojego gabinetu w raportach</li>
+        </ul>
+      </div>
+    </div>
+    <p class="sub" style="margin-top:16px;font-size:.9rem">Ceny w Polsce w Google Play; w innych krajach obowiązują ceny lokalne. Subskrypcja odnawiana automatycznie, możesz ją anulować w każdej chwili w Google Play. <a href="../../pl/uczelnie/">1 rok Pro dla uczelni</a>.</p>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:0">
+  <div class="wrap">
+    <h2>Najczęstsze pytania</h2>
+    <div class="faq">
+      <details><summary>Czy postural.fit stawia diagnozę?</summary><p>Nie. Aplikacja mierzy kąty na podstawie punktów, które specjalista sprawdza na zdjęciu, i porządkuje dokumentację. Interpretacja kliniczna i każda decyzja o leczeniu należą do specjalisty. To nie jest wyrób medyczny.</p></details>
+      <details><summary>Czy kąty są dokładne?</summary><p>To szacunki 2D zależne od ustawienia aparatu, postawy klienta i sprawdzonych punktów. Dlatego aplikacja prowadzi przez wykonanie zdjęć i pokazuje, kiedy zmiana między badaniami mieści się w błędzie pomiaru (około 5° dla głowy i szyi oraz 3° dla pozostałych kątów).</p></details>
+      <details><summary>Czy potrzebuję markerów naklejanych na skórę?</summary><p>Nie jest to konieczne. Aplikacja automatycznie umieszcza punkty anatomiczne na zdjęciu, a Ty przeciągasz każdy na właściwe miejsce. Jeśli już używasz markerów, pomagają sprawdzić punkty.</p></details>
+      <details><summary>Czy działa bez internetu?</summary><p>Tak. Wykrywanie punktów działa w telefonie, a klienci, zdjęcia i badania pozostają na urządzeniu. Bez konta i bez chmury.</p></details>
+      <details><summary>Ile to kosztuje?</summary><p>Wersja darmowa obejmuje wszystkie typy badań, kąty, kąty stawowe ze zdjęć i raport PDF, dla maksymalnie 3 klientów. Pro odblokowuje nielimitowanych klientów i porównania, wykresy trendu oraz raporty z logo gabinetu, za 11,99 zł miesięcznie lub 79,99 zł rocznie, z 14-dniowym okresem próbnym w planie rocznym.</p></details>
+      <details><summary>Czy jest wersja na iPhone'a?</summary><p>Wersja na iPhone'a i iPada wkrótce pojawi się w App Store. Obecnie aplikacja jest dostępna na Androida w Google Play.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band" style="padding-top:0">
+  <div class="wrap">
+    <h2>Wykonaj następną ocenę postawy w telefonie</h2>
+    <a class="cta" href="https://play.google.com/store/apps/details?id=fit.postural.app&amp;hl=pl&amp;referrer=utm_source%3Dsite%26utm_medium%3Dguide_pl">Pobierz za darmo z Google Play</a>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <p class="disclaimer wrap">Kąty są wartościami szacunkowymi opartymi na punktach zatwierdzonych przez specjalistę. postural.fit to narzędzie do dokumentacji i edukacji. Nie jest wyrobem medycznym i nie służy do diagnozowania, leczenia ani zapobiegania żadnym schorzeniom. Oprócz korzystania z tej aplikacji, a przed podjęciem jakiejkolwiek decyzji medycznej, zawsze zasięgnij porady lekarza.</p>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 postural<span class="dot">.</span>fit</span>
+    <span>
+      <a href="../../pl/">Strona główna</a>
+      <a href="../../privacy/">Prywatność</a>
+      <a href="../../support/">Pomoc</a>
+      <a href="../../pl/uczelnie/">1 rok Pro dla uczelni</a>
+    </span>
+  </div>
+  <div class="wrap langs"><a href="../../posture-assessment/" hreflang="en" lang="en">English</a><a href="../../avaliacao-postural/" hreflang="pt" lang="pt">Português</a><a href="../../es/evaluacion-postural/" hreflang="es" lang="es">Español</a><a href="../../fr/bilan-postural/" hreflang="fr" lang="fr">Français</a><a href="../../de/haltungsanalyse/" hreflang="de" lang="de">Deutsch</a><a href="../../it/valutazione-posturale/" hreflang="it" lang="it">Italiano</a><a href="../../nl/houdingsanalyse/" hreflang="nl" lang="nl">Nederlands</a><a href="../../pl/ocena-postawy/" hreflang="pl" lang="pl" aria-current="page">Polski</a></div>
+</footer>
+<script>
+document.addEventListener("click", function (e) {
+  var a = e.target.closest && e.target.closest("a[hreflang]");
+  if (a) try { localStorage.setItem("pf-lang", a.getAttribute("hreflang")); } catch (x) {}
+});
+</script>
+</body>
+</html>

@@ -15,6 +15,12 @@ NAMES = {"en": "English", "pt": "Português", "es": "Español", "fr": "Français
 PATH = {"en": "university/", "pt": "universidades/", "es": "es/universidades/", "fr": "fr/universites/",
         "de": "de/hochschulen/", "it": "it/universita/", "nl": "nl/onderwijs/", "pl": "pl/uczelnie/"}
 HOME = {l: ("" if l == "en" else f"{l}/") for l in ORDER}
+# The posture assessment guide (_build_guide.py imports this file, so its paths are repeated here).
+GUIDE = {"en": "posture-assessment/", "pt": "avaliacao-postural/", "es": "es/evaluacion-postural/", "fr": "fr/bilan-postural/",
+         "de": "de/haltungsanalyse/", "it": "it/valutazione-posturale/", "nl": "nl/houdingsanalyse/", "pl": "pl/ocena-postawy/"}
+GUIDE_LABEL = {"en": "Posture assessment guide", "pt": "Guia de avaliação postural", "es": "Guía de evaluación postural",
+               "fr": "Guide du bilan postural", "de": "Leitfaden Haltungsanalyse", "it": "Guida alla valutazione posturale",
+               "nl": "Gids houdingsanalyse", "pl": "Przewodnik po ocenie postawy"}
 CODE = '<span class="code">EDU·XXXXXX·27·XXXX</span>'
 
 T = {
@@ -86,7 +92,7 @@ T = {
         "Os rostos são pixelados nos relatórios e nas imagens compartilhadas."],
   cta_h="Estuda ou ensina fisioterapia?", cta="O pedido leva um minuto. Use o e-mail da sua instituição; o código chega nele.",
   disclaimer="O postural.fit é uma ferramenta de documentação e ensino. Não é um dispositivo médico e não diagnostica, trata nem previne nenhuma condição. Os ângulos são estimativas a partir de pontos conferidos pelo profissional.",
-  site="Site do postural.fit", privacy="Privacidade", extra=("avaliacao-postural/", "Guia de avaliação postural"),
+  site="Site do postural.fit", privacy="Privacidade",
 ),
 "es": dict(
   title="postural.fit Universidades", eyebrow="Programa universitario",
@@ -314,7 +320,7 @@ def page(l):
     steps = "\n".join(f'      <li><div><h3>{h}</h3><p class="muted">{p.replace("{FORM}", FORM)}</p></div></li>' for h, p in t["steps"])
     rules = "\n".join(f"      <dt>{a}</dt><dd>{b}</dd>" for a, b in t["rules"])
     langs = " · ".join(f'<a href="{up}{PATH[k]}" hreflang="{k}" lang="{k}"' + (' aria-current="page"' if k == l else "") + f">{NAMES[k]}</a>" for k in ORDER)
-    extra = f' · <a href="{up}{t["extra"][0]}">{t["extra"][1]}</a>' if "extra" in t else ""
+    extra = f' · <a href="{up}{GUIDE[l]}">{GUIDE_LABEL[l]}</a>'
     play = f"{PLAY}&amp;hl={l}"
     return f"""<!doctype html>
 <html lang="{lang_attr}">

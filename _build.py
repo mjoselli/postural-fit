@@ -4,6 +4,7 @@ Edit the texts here, then run `python3 _build.py`. Jekyll skips files starting w
 import json
 import _build_uni
 import _lang
+import _build_guide
 from _build_uni import PATH as UNI_PATH
 from pathlib import Path
 
@@ -113,7 +114,6 @@ T = {
   gift=("1 mês de Pro pela sua opinião", 'Conte o que falta em Ajustes → "O que falta no app?". Qualquer resposta, boa ou ruim, ativa o Pro por um mês.'),
   uni=("1 ano de Pro para universidades", "Alunos e professores de fisioterapia ganham um ano de Pro com um código pessoal. Peça com o e-mail da sua instituição; e-mails pessoais (Gmail, Hotmail, Outlook…) não são aceitos.", "Peça o seu código", "Como funciona o programa"),
   foot=("Privacidade", "Termos de uso", "Suporte"),
-  extra=("avaliacao-postural/", "Guia de avaliação postural"),
 ),
 "es": dict(
   title="postural.fit · Fotos posturales, ángulos e informes PDF",
@@ -425,7 +425,7 @@ def page(l):
     li = lambda xs: "\n".join(f"          <li>{x}</li>" for x in xs)
     pills = "".join(f"<span>{p}</span>" for p in t["pills"])
     f1, f2, f3 = t["foot"]
-    extra = f'\n      <a href="{up}{t["extra"][0]}">{t["extra"][1]}</a>' if "extra" in t else ""
+    extra = f'\n      <a href="{up}{_build_guide.PATH[l]}">{_build_guide.LABEL[l]}</a>'
     return f"""<!doctype html>
 <html lang="{l}">
 <head>
@@ -568,3 +568,4 @@ if __name__ == "__main__":
         out.write_text(page(l))
         print("wrote", out.relative_to(ROOT))
     _build_uni.build()
+    _build_guide.build(T)
