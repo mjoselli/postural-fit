@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 
 import _lang
+import _build_legal
 from _build_uni import GUIDE as PATH, GUIDE_LABEL as LABEL, PATH as UNI_PATH
 
 ROOT = Path(__file__).parent
@@ -617,7 +618,7 @@ def page(l, home_t):
       <h2>{g["priv_h"]}</h2>
       <p>{g["priv_p"]}</p>
       <div class="pills">{pills}</div>
-      <p style="margin-top:20px"><a href="{up}privacy/" style="color:var(--lime)">{h["priv_link"]}</a></p>
+      <p style="margin-top:20px"><a href="{up}{_build_legal.PRIV[l]}" style="color:var(--lime)">{h["priv_link"]}</a></p>
     </div>
   </div>
 </section>
@@ -672,8 +673,8 @@ def page(l, home_t):
     <span>© 2026 postural<span class="dot">.</span>fit</span>
     <span>
       <a href="{home_url or "./"}">{g["home"]}</a>
-      <a href="{up}privacy/">{f1}</a>
-      <a href="{up}support/">{f3}</a>
+      <a href="{up}{_build_legal.PRIV[l]}">{f1}</a>
+      <a href="{up}{_build_legal.SUP[l]}">{f3}</a>
       <a href="{up}{UNI_PATH[l]}">{h["uni"][0]}</a>
     </span>
   </div>

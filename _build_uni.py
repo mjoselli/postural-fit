@@ -4,6 +4,7 @@ Run by _build.py (or on its own). Jekyll skips files starting with _, so these a
 from pathlib import Path
 
 import _lang
+import _build_legal
 
 ROOT = Path(__file__).parent
 SITE = "https://mjoselli.github.io/postural-fit/"
@@ -421,7 +422,7 @@ def page(l):
 <footer>
   <div class="wrap">
     <p>{t["disclaimer"]}</p>
-    <p><a href="{up}{HOME[l]}">{t["site"]}</a>{extra} · <a href="{up}privacy/">{t["privacy"]}</a></p>
+    <p><a href="{up}{HOME[l]}">{t["site"]}</a>{extra} · <a href="{up}{_build_legal.PRIV[l]}">{t["privacy"]}</a></p>
     <p>{langs}</p>
   </div>
 </footer>

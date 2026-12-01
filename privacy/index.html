@@ -2,8 +2,33 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>
+(function () {
+  var t = {"pt": "../pt/privacy/", "es": "../es/privacy/", "fr": "../fr/privacy/", "de": "../de/privacy/", "it": "../it/privacy/", "nl": "../nl/privacy/", "pl": "../pl/privacy/"};
+  if (/bot|crawl|spider|slurp|preview|lighthouse/i.test(navigator.userAgent)) return;
+  if (document.referrer.indexOf(location.origin + "/postural-fit/") === 0) return;
+  var saved = null;
+  try { saved = localStorage.getItem("pf-lang"); } catch (e) {}
+  var langs = saved ? [saved] : (navigator.languages || [navigator.language || ""]);
+  for (var i = 0; i < langs.length; i++) {
+    var c = String(langs[i]).slice(0, 2).toLowerCase();
+    if (c === "en") return;
+    if (t[c]) { location.replace(t[c] + location.hash); return; }
+  }
+})();
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy · postural.fit</title>
+<link rel="canonical" href="https://mjoselli.github.io/postural-fit/privacy/">
+<link rel="alternate" hreflang="en" href="https://mjoselli.github.io/postural-fit/privacy/">
+<link rel="alternate" hreflang="pt" href="https://mjoselli.github.io/postural-fit/pt/privacy/">
+<link rel="alternate" hreflang="es" href="https://mjoselli.github.io/postural-fit/es/privacy/">
+<link rel="alternate" hreflang="fr" href="https://mjoselli.github.io/postural-fit/fr/privacy/">
+<link rel="alternate" hreflang="de" href="https://mjoselli.github.io/postural-fit/de/privacy/">
+<link rel="alternate" hreflang="it" href="https://mjoselli.github.io/postural-fit/it/privacy/">
+<link rel="alternate" hreflang="nl" href="https://mjoselli.github.io/postural-fit/nl/privacy/">
+<link rel="alternate" hreflang="pl" href="https://mjoselli.github.io/postural-fit/pl/privacy/">
+<link rel="alternate" hreflang="x-default" href="https://mjoselli.github.io/postural-fit/privacy/">
 <meta name="theme-color" content="#0B1F2A">
 <link rel="icon" href="../icon.png">
 <link rel="stylesheet" href="../style.css">
@@ -14,7 +39,8 @@
   <div class="wrap">
     <nav>
       <a class="brand" href="../"><img src="../mark.png" alt=""><span>postural<b>.</b>fit</span></a>
-      <div class="links"><a href="../#features">Features</a><a href="../#pricing">Pricing</a><a href="./">Privacy</a></div>
+      <div class="links"><a href="../#features">Features</a><a href="../#pricing">Pricing</a><a href="../privacy/">Privacy</a></div>
+      <details class="lang"><summary aria-label="Language">🌐 EN</summary><div><a href="../privacy/" hreflang="en" lang="en" aria-current="page">English</a><a href="../pt/privacy/" hreflang="pt" lang="pt">Português</a><a href="../es/privacy/" hreflang="es" lang="es">Español</a><a href="../fr/privacy/" hreflang="fr" lang="fr">Français</a><a href="../de/privacy/" hreflang="de" lang="de">Deutsch</a><a href="../it/privacy/" hreflang="it" lang="it">Italiano</a><a href="../nl/privacy/" hreflang="nl" lang="nl">Nederlands</a><a href="../pl/privacy/" hreflang="pl" lang="pl">Polski</a></div></details>
     </nav>
     <h1 style="margin-top:48px">Privacy <em>Policy</em></h1>
     <p class="lead">Your clients' data stays on your device. We never see it.</p>
@@ -23,44 +49,33 @@
 
 <main class="doc">
   <p><strong>Last updated:</strong> November 30, 2026</p>
-
   <h2>Data we collect</h2>
   <p>Only what you choose to send through the optional feedback form (see below). postural.fit has no account, no sign-in, no analytics, no advertising and no tracking. The app never sends your clients' data, photos or exam results to us or to any third party.</p>
   <p>On Android, the on-device Google ML Kit libraries the app uses may send Google limited diagnostic information (such as the device model, app and library versions, performance and errors) to keep them working. This never includes photos, client data or exam results. See <a href="https://developers.google.com/ml-kit/terms">ML Kit's terms</a>.</p>
-
   <h2>Feedback form</h2>
-<p>In Settings, "What's missing in the app?" lets you send us a written answer. Only if you tap Send, the app sends your answer together with the platform (iOS or Android), the app version and the app language to a Google Form that we own. Nothing else is sent: no client data, photos, exam results, device identifiers or contact details, and the answer is not linked to you or your device. Please don't write personal or client information in it.</p>
-<p>Google Forms stores the answers for us, under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. We read them only to improve the app and don't share them. To have an answer deleted, email us with its text.</p>
-<p>Sending an answer turns on Pro free for 30 days, once; the end date is kept only on your device.</p>
-
-<h2>University programme</h2>
-<p>A university code is checked on your device; entering it sends nothing, and the end date of the free year is kept only on your device. If you request a code through our request form (Google Forms), we use the name, email, institution and course you give only to send you the code and to run the programme, and delete them on request.</p>
-
-<h2>Data stored on your device</h2>
+  <p>In Settings, "What's missing in the app?" lets you send us a written answer. Only if you tap Send, the app sends your answer together with the platform (iOS or Android), the app version and the app language to a Google Form that we own. Nothing else is sent: no client data, photos, exam results, device identifiers or contact details, and the answer is not linked to you or your device. Please don't write personal or client information in it.</p>
+  <p>Google Forms stores the answers for us, under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. We read them only to improve the app and don't share them. To have an answer deleted, email us with its text.</p>
+  <p>Sending an answer turns on Pro free for 30 days, once; the end date is kept only on your device.</p>
+  <h2>University programme</h2>
+  <p>A university code is checked on your device; entering it sends nothing, and the end date of the free year is kept only on your device. If you request a code through our request form (Google Forms), we use the name, email, institution and course you give only to send you the code and to run the programme, and delete them on request.</p>
+  <h2>Data stored on your device</h2>
   <p>Client records (name, sex and, optionally, height, weight and birth date), exam photos, landmarks, pain diagrams, signed photo consent, settings and generated reports are stored only on your device, inside the app. On iPhone and iPad, the number of clients created on the free plan is kept in the device's Keychain; on Android, it is kept in the app's private storage.</p>
   <p>On iPhone and iPad, your device's own backups (iCloud or computer) may include this data, under Apple's terms. On Android, the app is excluded from device and Google backups. Deleting a client, an exam or the app removes that data from the device.</p>
   <p>You are responsible for the client data you enter and for obtaining your clients' consent.</p>
-
   <h2>Camera and photos</h2>
   <p>The camera is used only to photograph a client's posture. Photos you import (through the system photo picker on Android) are copied into the app; the app cannot see the rest of your photo library.</p>
-
   <h2>On-device processing</h2>
   <p>Landmark detection uses Apple's Vision framework, and the optional findings summary uses Apple Intelligence's on-device model. Both run entirely on your device.</p>
   <p>On Android, landmark detection, background removal and face detection use Google ML Kit, which also runs entirely on your device; photos are never uploaded.</p>
-
   <h2>Sharing and export</h2>
   <p>Reports, images and data exports leave the app only when you share them yourself, to the destination you choose. Faces are pixelated on shared PDFs and images by default, and always on the before-and-after image made for Instagram. Data exports replace client names with a patient code.</p>
-
   <h2>Purchases</h2>
   <p>Subscriptions are processed by Apple through the App Store. We receive no payment details. See <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</p>
   <p>On Android, subscriptions are processed by Google through Google Play, and we receive no payment details. See <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
-
   <h2>Children</h2>
   <p>The app is meant for health and fitness professionals and is not directed at children.</p>
-
   <h2>Changes</h2>
   <p>If this policy changes, the new version will be posted on this page with a new date.</p>
-
   <h2>Contact</h2>
   <p>Questions? Email <a href="mailto:mejoselli@gmail.com">mejoselli@gmail.com</a> or <a href="https://github.com/mjoselli/postural-fit/issues">open an issue</a>.</p>
 </main>
@@ -70,11 +85,18 @@
     <span>© 2026 postural<span class="dot">.</span>fit</span>
     <span>
       <a href="../">Home</a>
-      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a>
       <a href="../support/">Support</a>
+      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a>
+      <a href="../posture-assessment/">Posture assessment guide</a>
     </span>
   </div>
+  <div class="wrap langs"><a href="../privacy/" hreflang="en" lang="en" aria-current="page">English</a><a href="../pt/privacy/" hreflang="pt" lang="pt">Português</a><a href="../es/privacy/" hreflang="es" lang="es">Español</a><a href="../fr/privacy/" hreflang="fr" lang="fr">Français</a><a href="../de/privacy/" hreflang="de" lang="de">Deutsch</a><a href="../it/privacy/" hreflang="it" lang="it">Italiano</a><a href="../nl/privacy/" hreflang="nl" lang="nl">Nederlands</a><a href="../pl/privacy/" hreflang="pl" lang="pl">Polski</a></div>
 </footer>
-
+<script>
+document.addEventListener("click", function (e) {
+  var a = e.target.closest && e.target.closest("a[hreflang]");
+  if (a) try { localStorage.setItem("pf-lang", a.getAttribute("hreflang")); } catch (x) {}
+});
+</script>
 </body>
 </html>

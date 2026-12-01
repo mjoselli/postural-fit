@@ -4,6 +4,7 @@ Edit the texts here, then run `python3 _build.py`. Jekyll skips files starting w
 import json
 import _build_uni
 import _lang
+import _build_legal
 import _build_guide
 from _build_uni import PATH as UNI_PATH
 from pathlib import Path
@@ -104,7 +105,7 @@ T = {
   priv_h2='Privacidade <span class="hl">de verdade</span>',
   priv_p="Clientes, fotos e exames ficam no seu aparelho. Sem conta, sem nuvem, sem rastreamento. A detecção dos pontos roda no aparelho.",
   pills=["Sem conta", "Sem nuvem", "Sem analytics", "Detecção no aparelho", "Rosto pixelado"],
-  priv_link="Leia a política de privacidade (em inglês) →",
+  priv_link="Leia a política de privacidade →",
   price_h2="Comece grátis. Vá de Pro quando crescer.",
   price_sub="Todos os tipos de exame, ângulos articulares, pontos de atenção, limites personalizados e relatórios são grátis. O Pro tira os limites e coloca a sua marca.",
   free=("Grátis", "R$ 0", ["Até 3 clientes", "Todos os tipos de exame, ângulos nas fotos e ângulos articulares", "Limites personalizados", "Relatórios em PDF", "Uma comparação por cliente"]),
@@ -148,7 +149,7 @@ T = {
   priv_h2='Privacidad <span class="hl">de verdad</span>',
   priv_p="Pacientes, fotos y evaluaciones se quedan en tu dispositivo. Sin cuenta, sin nube, sin rastreo. La detección de puntos se hace en el dispositivo.",
   pills=["Sin cuenta", "Sin nube", "Sin analíticas", "Detección en el dispositivo", "Rostros pixelados"],
-  priv_link="Lee la política de privacidad (en inglés) →",
+  priv_link="Lee la política de privacidad →",
   price_h2="Empieza gratis. Pásate a Pro cuando crezcas.",
   price_sub="Todos los tipos de evaluación, ángulos articulares, puntos de atención, límites personalizados e informes son gratis. Pro quita los límites y agrega tu marca.",
   free=("Gratis", "US$0", ["Hasta 3 pacientes", "Todos los tipos de evaluación, ángulos en fotos y ángulos articulares", "Límites personalizados", "Informes PDF", "Una comparación por paciente"]),
@@ -192,7 +193,7 @@ T = {
   priv_h2='La confidentialité, <span class="hl">par défaut</span>',
   priv_p="Patients, photos et examens restent sur votre appareil. Aucun compte, aucun cloud, aucun suivi. La détection des repères se fait sur l'appareil.",
   pills=["Aucun compte", "Aucun cloud", "Aucune mesure d'audience", "Détection sur l'appareil", "Visages pixelisés"],
-  priv_link="Lire la politique de confidentialité (en anglais) →",
+  priv_link="Lire la politique de confidentialité →",
   price_h2="Commencez gratuitement. Passez à Pro en grandissant.",
   price_sub="Tous les types d'examen, angles articulaires, points d'attention, limites personnalisées et rapports sont gratuits. Pro lève les limites et ajoute votre identité.",
   free=("Gratuit", "0 US$", ["Jusqu'à 3 patients", "Tous les types d'examen, angles sur photo et angles articulaires", "Limites personnalisées", "Rapports PDF", "Une comparaison par patient"]),
@@ -236,7 +237,7 @@ T = {
   priv_h2='Konsequent <span class="hl">privat</span>',
   priv_p="Klienten, Fotos und Untersuchungen bleiben auf Ihrem Gerät. Kein Konto, keine Cloud, kein Tracking. Die Punkterkennung läuft auf dem Gerät.",
   pills=["Kein Konto", "Keine Cloud", "Keine Analytics", "Erkennung auf dem Gerät", "Verpixelte Gesichter"],
-  priv_link="Datenschutzerklärung lesen (Englisch) →",
+  priv_link="Datenschutzerklärung lesen →",
   price_h2="Kostenlos starten. Pro, wenn Sie wachsen.",
   price_sub="Alle Untersuchungsarten, Gelenkwinkel, Fokusbereiche, eigene Grenzwerte und Berichte sind kostenlos. Pro hebt die Limits auf und bringt Ihr Logo.",
   free=("Kostenlos", "0 US$", ["Bis zu 3 Klienten", "Alle Untersuchungsarten, Fotowinkel und Gelenkwinkel", "Eigene Grenzwerte", "PDF-Berichte", "Ein Vergleich pro Klient"]),
@@ -280,7 +281,7 @@ T = {
   priv_h2='Privacy per <span class="hl">scelta</span>',
   priv_p="Clienti, foto e valutazioni restano sul tuo dispositivo. Nessun account, nessun cloud, nessun tracciamento. Il rilevamento dei punti avviene sul dispositivo.",
   pills=["Nessun account", "Nessun cloud", "Nessuna analisi", "Rilevamento sul dispositivo", "Volti pixelati"],
-  priv_link="Leggi l'informativa sulla privacy (in inglese) →",
+  priv_link="Leggi l'informativa sulla privacy →",
   price_h2="Inizia gratis. Passa a Pro quando cresci.",
   price_sub="Tutti i tipi di valutazione, angoli articolari, punti di attenzione, soglie personalizzate e referti sono gratuiti. Pro toglie i limiti e aggiunge il tuo marchio.",
   free=("Gratis", "0 US$", ["Fino a 3 clienti", "Tutti i tipi di valutazione, angoli dalle foto e angoli articolari", "Soglie personalizzate", "Referti PDF", "Un confronto per cliente"]),
@@ -324,7 +325,7 @@ T = {
   priv_h2='Standaard <span class="hl">privé</span>',
   priv_p="Cliënten, foto's en onderzoeken blijven op je apparaat. Geen account, geen cloud, geen tracking. De puntdetectie draait op het apparaat.",
   pills=["Geen account", "Geen cloud", "Geen analytics", "Detectie op het apparaat", "Gepixelde gezichten"],
-  priv_link="Lees het privacybeleid (Engels) →",
+  priv_link="Lees het privacybeleid →",
   price_h2="Begin gratis. Ga voor Pro als je groeit.",
   price_sub="Alle onderzoekstypen, gewrichtshoeken, aandachtspunten, eigen grenswaarden en rapporten zijn gratis. Pro haalt de limieten weg en voegt je logo toe.",
   free=("Gratis", "US$ 0", ["Tot 3 cliënten", "Alle onderzoekstypen, fotohoeken en gewrichtshoeken", "Eigen grenswaarden", "Pdf-rapporten", "Eén vergelijking per cliënt"]),
@@ -368,7 +369,7 @@ T = {
   priv_h2='Prywatność <span class="hl">z założenia</span>',
   priv_p="Klienci, zdjęcia i badania pozostają na Twoim urządzeniu. Bez konta, bez chmury, bez śledzenia. Wykrywanie punktów działa na urządzeniu.",
   pills=["Bez konta", "Bez chmury", "Bez analityki", "Wykrywanie na urządzeniu", "Rozmyte twarze"],
-  priv_link="Przeczytaj politykę prywatności (po angielsku) →",
+  priv_link="Przeczytaj politykę prywatności →",
   price_h2="Zacznij za darmo. Przejdź na Pro, gdy się rozwiniesz.",
   price_sub="Wszystkie typy badań, kąty stawowe, obszary uwagi, własne progi i raporty są darmowe. Pro znosi limity i dodaje Twoją markę.",
   free=("Darmowa", "0 zł", ["Do 3 klientów", "Wszystkie typy badań, kąty ze zdjęć i kąty stawowe", "Własne progi", "Raporty PDF", "Jedno porównanie na klienta"]),
@@ -457,7 +458,7 @@ def page(l):
   <div class="wrap">
     <nav>
       <a class="brand" href="{here}"><img src="{up}mark.png" alt=""><span>postural<b>.</b>fit</span></a>
-      <div class="links"><a href="#features">{t["nav"][0]}</a><a href="#pricing">{t["nav"][1]}</a><a href="{up}privacy/">{t["nav"][2]}</a></div>
+      <div class="links"><a href="#features">{t["nav"][0]}</a><a href="#pricing">{t["nav"][1]}</a><a href="{up}{_build_legal.PRIV[l]}">{t["nav"][2]}</a></div>
       <details class="lang"><summary aria-label="Language">🌐 {l.upper()}</summary><div>{langs}</div></details>
     </nav>
     <h1>{t["h1"]}</h1>
@@ -502,7 +503,7 @@ def page(l):
       <h2>{t["priv_h2"]}</h2>
       <p>{t["priv_p"]}</p>
       <div class="pills">{pills}</div>
-      <p style="margin-top:20px"><a href="{up}privacy/" style="color:var(--lime)">{t["priv_link"]}</a></p>
+      <p style="margin-top:20px"><a href="{up}{_build_legal.PRIV[l]}" style="color:var(--lime)">{t["priv_link"]}</a></p>
     </div>
   </div>
 </section>
@@ -546,9 +547,9 @@ def page(l):
   <div class="wrap">
     <span>© 2026 postural<span class="dot">.</span>fit</span>
     <span>
-      <a href="{up}privacy/">{f1}</a>
+      <a href="{up}{_build_legal.PRIV[l]}">{f1}</a>
       <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">{f2}</a>
-      <a href="{up}support/">{f3}</a>{extra}
+      <a href="{up}{_build_legal.SUP[l]}">{f3}</a>{extra}
     </span>
   </div>
   <div class="wrap langs">{langs}</div>
@@ -569,3 +570,4 @@ if __name__ == "__main__":
         print("wrote", out.relative_to(ROOT))
     _build_uni.build()
     _build_guide.build(T)
+    _build_legal.build(_build_uni.PATH, _build_uni.GUIDE, _build_uni.GUIDE_LABEL)
