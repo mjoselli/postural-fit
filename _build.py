@@ -63,7 +63,7 @@ T = {
        ["Unlimited clients", "Unlimited comparisons", "Trend of 3–6 exams with charts", "Your clinic's name and logo on reports"]),
   price_note="Prices in USD; local prices vary by country. Auto-renewing subscription, cancel anytime in Google Play.",
   gift=("A month of Pro for your feedback", 'Tell us what\'s missing in Settings → "What\'s missing in the app?". Any answer, good or bad, turns on Pro for a month.'),
-  uni=("A year of Pro for universities", "Physical therapy students and teachers get a free year of Pro with a personal code. Request it with your institution's email address; personal addresses (Gmail, Hotmail, Outlook…) aren't accepted.", "Request your code"),
+  uni=("A year of Pro for universities", "Physical therapy students and teachers get a free year of Pro with a personal code. Request it with your institution's email address; personal addresses (Gmail, Hotmail, Outlook…) aren't accepted.", "Request your code", "How the programme works (in Portuguese)"),
   disclaimer="Angles are estimates based on points the professional checks. postural.fit is a documentation and education tool. It is not a medical device and does not diagnose, treat or prevent any condition. Always seek a doctor's advice in addition to using this app and before making any medical decisions.",
   foot=("Privacy", "Terms of Use", "Support"),
 ),
@@ -108,7 +108,7 @@ T = {
        ["Clientes ilimitados", "Comparações ilimitadas", "Evolução de 3 a 6 exames em gráficos", "O nome e o logo da sua clínica nos relatórios"]),
   price_note="Preços no Brasil; em outros países o preço é local. Assinatura com renovação automática, cancele quando quiser no Google Play.",
   gift=("1 mês de Pro pela sua opinião", 'Conte o que falta em Ajustes → "O que falta no app?". Qualquer resposta, boa ou ruim, ativa o Pro por um mês.'),
-  uni=("1 ano de Pro para universidades", "Alunos e professores de fisioterapia ganham um ano de Pro com um código pessoal. Peça com o e-mail da sua instituição; e-mails pessoais (Gmail, Hotmail, Outlook…) não são aceitos.", "Peça o seu código"),
+  uni=("1 ano de Pro para universidades", "Alunos e professores de fisioterapia ganham um ano de Pro com um código pessoal. Peça com o e-mail da sua instituição; e-mails pessoais (Gmail, Hotmail, Outlook…) não são aceitos.", "Peça o seu código", "Como funciona o programa"),
   foot=("Privacidade", "Termos de uso", "Suporte"),
   extra=("avaliacao-postural/", "Guia de avaliação postural"),
 ),
@@ -153,7 +153,7 @@ T = {
        ["Pacientes ilimitados", "Comparaciones ilimitadas", "Evolución de 3 a 6 evaluaciones en gráficas", "El nombre y el logo de tu clínica en los informes"]),
   price_note="Precios en USD; el precio local varía según el país. Suscripción con renovación automática, cancela cuando quieras en Google Play.",
   gift=("1 mes de Pro por tu opinión", 'Cuéntanos qué falta en Ajustes → "¿Qué le falta a la app?". Cualquier respuesta, buena o mala, activa Pro durante un mes.'),
-  uni=("1 año de Pro para universidades", "Estudiantes y profesores de fisioterapia obtienen un año de Pro con un código personal. Pídelo con el correo de tu institución; no se aceptan correos personales (Gmail, Hotmail, Outlook…).", "Pide tu código"),
+  uni=("1 año de Pro para universidades", "Estudiantes y profesores de fisioterapia obtienen un año de Pro con un código personal. Pídelo con el correo de tu institución; no se aceptan correos personales (Gmail, Hotmail, Outlook…).", "Pide tu código", "Cómo funciona el programa (en portugués)"),
   foot=("Privacidad", "Términos de uso", "Soporte"),
 ),
 "fr": dict(
@@ -197,7 +197,7 @@ T = {
        ["Patients illimités", "Comparaisons illimitées", "Tendance de 3 à 6 examens en graphiques", "Le nom et le logo de votre cabinet sur les rapports"]),
   price_note="Prix en USD ; les prix locaux varient selon le pays. Abonnement à renouvellement automatique, résiliable à tout moment dans Google Play.",
   gift=("1 mois de Pro contre votre avis", "Dites-nous ce qui manque dans Réglages → « Que manque-t-il à l'appli ? ». Toute réponse, positive ou négative, active Pro pendant un mois."),
-  uni=("1 an de Pro pour les universités", "Les étudiants et enseignants en kinésithérapie obtiennent un an de Pro avec un code personnel. Faites la demande avec l'adresse e-mail de votre établissement ; les adresses personnelles (Gmail, Hotmail, Outlook…) ne sont pas acceptées.", "Demandez votre code"),
+  uni=("1 an de Pro pour les universités", "Les étudiants et enseignants en kinésithérapie obtiennent un an de Pro avec un code personnel. Faites la demande avec l'adresse e-mail de votre établissement ; les adresses personnelles (Gmail, Hotmail, Outlook…) ne sont pas acceptées.", "Demandez votre code", "Fonctionnement du programme (en portugais)"),
   foot=("Confidentialité", "Conditions d'utilisation", "Assistance"),
 ),
 "de": dict(
@@ -241,7 +241,7 @@ T = {
        ["Unbegrenzte Klienten", "Unbegrenzte Vergleiche", "Verlauf über 3–6 Untersuchungen mit Diagrammen", "Name und Logo Ihrer Praxis in Berichten"]),
   price_note="Preise in USD; lokale Preise variieren je nach Land. Automatisch verlängertes Abo, jederzeit in Google Play kündbar.",
   gift=("1 Monat Pro für Ihr Feedback", "Sagen Sie uns unter Einstellungen → „Was fehlt in der App?“, was fehlt. Jede Antwort, ob positiv oder negativ, schaltet Pro für einen Monat frei."),
-  uni=("1 Jahr Pro für Hochschulen", "Studierende und Lehrende der Physiotherapie erhalten ein Jahr Pro mit einem persönlichen Code. Fordern Sie ihn mit der E-Mail-Adresse Ihrer Hochschule an; private Adressen (Gmail, Hotmail, Outlook …) werden nicht akzeptiert.", "Code anfordern"),
+  uni=("1 Jahr Pro für Hochschulen", "Studierende und Lehrende der Physiotherapie erhalten ein Jahr Pro mit einem persönlichen Code. Fordern Sie ihn mit der E-Mail-Adresse Ihrer Hochschule an; private Adressen (Gmail, Hotmail, Outlook …) werden nicht akzeptiert.", "Code anfordern", "So funktioniert das Programm (auf Portugiesisch)"),
   foot=("Datenschutz", "Nutzungsbedingungen", "Support"),
 ),
 "it": dict(
@@ -285,7 +285,7 @@ T = {
        ["Clienti illimitati", "Confronti illimitati", "Andamento di 3–6 valutazioni con grafici", "Il nome e il logo del tuo studio nei referti"]),
   price_note="Prezzi in USD; i prezzi locali variano in base al paese. Abbonamento con rinnovo automatico, disdici quando vuoi su Google Play.",
   gift=("1 mese di Pro per la tua opinione", 'Dicci cosa manca in Impostazioni → "Cosa manca nell\'app?". Qualsiasi risposta, positiva o negativa, attiva Pro per un mese.'),
-  uni=("1 anno di Pro per le università", "Studenti e docenti di fisioterapia ricevono un anno di Pro con un codice personale. Richiedilo con l'e-mail del tuo istituto; gli indirizzi personali (Gmail, Hotmail, Outlook…) non sono accettati.", "Richiedi il tuo codice"),
+  uni=("1 anno di Pro per le università", "Studenti e docenti di fisioterapia ricevono un anno di Pro con un codice personale. Richiedilo con l'e-mail del tuo istituto; gli indirizzi personali (Gmail, Hotmail, Outlook…) non sono accettati.", "Richiedi il tuo codice", "Come funziona il programma (in portoghese)"),
   foot=("Privacy", "Termini d'uso", "Assistenza"),
 ),
 "nl": dict(
@@ -329,7 +329,7 @@ T = {
        ["Onbeperkt cliënten", "Onbeperkt vergelijkingen", "Verloop van 3–6 onderzoeken in grafieken", "Naam en logo van je praktijk op rapporten"]),
   price_note="Prijzen in USD; lokale prijzen verschillen per land. Automatisch verlengend abonnement, altijd op te zeggen in Google Play.",
   gift=("1 maand Pro voor je feedback", "Vertel ons wat er mist via Instellingen → ‘Wat mist er in de app?’. Elk antwoord, positief of negatief, zet Pro een maand aan."),
-  uni=("1 jaar Pro voor het onderwijs", "Studenten en docenten fysiotherapie krijgen een jaar Pro met een persoonlijke code. Vraag hem aan met het e-mailadres van je onderwijsinstelling; persoonlijke adressen (Gmail, Hotmail, Outlook…) worden niet geaccepteerd.", "Vraag je code aan"),
+  uni=("1 jaar Pro voor het onderwijs", "Studenten en docenten fysiotherapie krijgen een jaar Pro met een persoonlijke code. Vraag hem aan met het e-mailadres van je onderwijsinstelling; persoonlijke adressen (Gmail, Hotmail, Outlook…) worden niet geaccepteerd.", "Vraag je code aan", "Hoe het programma werkt (in het Portugees)"),
   foot=("Privacy", "Gebruiksvoorwaarden", "Support"),
 ),
 "pl": dict(
@@ -373,7 +373,7 @@ T = {
        ["Nielimitowani klienci", "Nielimitowane porównania", "Trend 3–6 badań na wykresach", "Nazwa i logo Twojego gabinetu w raportach"]),
   price_note="Ceny w Polsce w Google Play; w innych krajach obowiązują ceny lokalne. Subskrypcja odnawiana automatycznie, możesz ją anulować w każdej chwili w Google Play.",
   gift=("1 miesiąc Pro za Twoją opinię", "Napisz, czego brakuje, w Ustawienia → „Czego brakuje w aplikacji?”. Każda odpowiedź, dobra czy zła, włącza Pro na miesiąc."),
-  uni=("1 rok Pro dla uczelni", "Studenci i wykładowcy fizjoterapii otrzymują rok Pro z osobistym kodem. Poproś o niego z adresu e-mail swojej uczelni; adresy prywatne (Gmail, Hotmail, Outlook…) nie są akceptowane.", "Poproś o kod"),
+  uni=("1 rok Pro dla uczelni", "Studenci i wykładowcy fizjoterapii otrzymują rok Pro z osobistym kodem. Poproś o niego z adresu e-mail swojej uczelni; adresy prywatne (Gmail, Hotmail, Outlook…) nie są akceptowane.", "Poproś o kod", "Jak działa program (po portugalsku)"),
   foot=("Prywatność", "Warunki korzystania", "Pomoc"),
 ),
 }
@@ -529,7 +529,7 @@ def page(l):
       <div class="card"><div class="ico">💬</div><h3>{t["gift"][0]}</h3>
         <p>{t["gift"][1]}</p></div>
       <div class="card"><div class="ico">🎓</div><h3>{t["uni"][0]}</h3>
-        <p>{t["uni"][1]} <a href="{FORM}">{t["uni"][2]}</a>.</p></div>
+        <p>{t["uni"][1]} <a href="{FORM}">{t["uni"][2]}</a> · <a href="{up}universidades/" hreflang="pt">{t["uni"][3]}</a></p></div>
     </div>
   </div>
 </section>

@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Programa universitário do postural.fit: alunos e professores de fisioterapia ganham um ano de Pro grátis com um código pessoal, pedido com o e-mail da instituição.">
+<link rel="canonical" href="https://mjoselli.github.io/postural-fit/universidades/">
+<meta property="og:title" content="postural.fit Universidades">
+<meta property="og:image" content="https://mjoselli.github.io/postural-fit/shots/pt/01.jpg">
+<link rel="icon" href="../icon.png">
+<title>postural.fit Universidades</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: an ink hero band like the app's capture screens, then one reading column of short sections on paper. */
+:root {
+  --ink: #0b1f2a;          /* hero band, both themes */
+  --ink-2: #12303f;
+  --lime: #c8f031;         /* highlight on ink only */
+  --on-ink: #f3f6f4;
+  --on-ink-dim: #a9bcc2;
+  --bg: #f6f8f7;
+  --surface: #ffffff;
+  --fg: #12232b;
+  --muted: #55676e;
+  --line: #dfe6e4;
+  --teal: #0f766e;
+  --teal-soft: #e3f1ef;
+  --font: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0e1a20; --surface: #15252d; --fg: #e8eeec; --muted: #9db0b5; --line: #24363e; --teal: #3cc7b6; --teal-soft: #173a3a; color-scheme: dark;
+} }
+:root[data-theme="dark"] {
+  --bg: #0e1a20; --surface: #15252d; --fg: #e8eeec; --muted: #9db0b5; --line: #24363e; --teal: #3cc7b6; --teal-soft: #173a3a; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--fg); font-family: var(--font); font-size: 16px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+a { color: var(--teal); }
+a:focus-visible, .btn:focus-visible { outline: 3px solid var(--lime); outline-offset: 3px; }
+.wrap { max-width: 760px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+
+.hero { background: radial-gradient(circle at 18% 10%, rgba(45, 212, 191, 0.28), transparent 45%), linear-gradient(170deg, var(--ink-2), var(--ink) 70%);
+  color: var(--on-ink); margin-top: calc(-1 * env(safe-area-inset-top, 0px)); padding-top: calc(env(safe-area-inset-top, 0px) + 40px); padding-bottom: 56px; }
+.hero .wrap { display: grid; gap: 20px; }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 18px; letter-spacing: 0.01em; }
+.brand img { width: 32px; height: 32px; border-radius: 8px; }
+.brand b { color: #2dd4bf; font-weight: 700; }
+.eyebrow { font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--lime); margin-top: 24px; }
+h1 { font-size: clamp(34px, 6.2vw, 54px); line-height: 1.05; font-weight: 800; letter-spacing: -0.025em; margin: 0; text-wrap: balance; max-width: 16ch; }
+h1 em { font-style: normal; color: var(--lime); }
+.lede { color: var(--on-ink-dim); font-size: 18px; max-width: 54ch; margin: 0; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
+.btn { display: inline-flex; align-items: center; gap: 8px; padding: 13px 20px; border-radius: 999px; font-weight: 700; text-decoration: none; font-size: 15px; }
+.btn.primary { background: var(--lime); color: var(--ink); }
+.btn.ghost { border: 1.5px solid rgba(243, 246, 244, 0.35); color: var(--on-ink); }
+.btn.primary:hover { filter: brightness(1.06); }
+.btn.ghost:hover { border-color: var(--on-ink); }
+
+/* An angle readout like the app's results list: the subject's own vernacular. */
+.readout { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; font-family: var(--mono); font-size: 13px; }
+.readout span { padding: 6px 10px; border-radius: 8px; background: rgba(255, 255, 255, 0.07); color: var(--on-ink); white-space: nowrap; }
+.readout span i { font-style: normal; color: var(--lime); }
+
+main { display: grid; gap: 56px; padding-block: 56px 72px; }
+section { display: grid; gap: 16px; }
+h2 { font-size: 26px; line-height: 1.2; font-weight: 800; letter-spacing: -0.015em; margin: 0; text-wrap: balance; }
+h3 { font-size: 16px; font-weight: 700; margin: 0; }
+p { margin: 0; max-width: 65ch; }
+.muted { color: var(--muted); }
+
+.plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.plan { border: 1px solid var(--line); border-radius: 16px; padding: 20px; display: grid; gap: 10px; align-content: start; background: var(--surface); }
+.plan.pro { border-color: var(--teal); box-shadow: 0 0 0 1px var(--teal) inset; }
+.tag { justify-self: start; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 3px 9px; border-radius: 999px; background: var(--teal-soft); color: var(--teal); }
+ul.ticks { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+ul.ticks li { padding-left: 24px; position: relative; }
+ul.ticks li::before { content: ""; position: absolute; left: 2px; top: 0.55em; width: 10px; height: 6px; border-left: 2px solid var(--teal); border-bottom: 2px solid var(--teal); transform: rotate(-45deg); }
+
+.uses { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+.uses div { display: grid; gap: 6px; border-top: 2px solid var(--line); padding-top: 14px; }
+
+ol.steps { list-style: none; counter-reset: step; padding: 0; margin: 0; display: grid; gap: 18px; }
+ol.steps li { counter-increment: step; display: grid; grid-template-columns: 36px 1fr; gap: 14px; align-items: start; }
+ol.steps li::before { content: counter(step); width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; font-weight: 800; background: var(--teal); color: var(--surface); }
+ol.steps li > div { display: grid; gap: 4px; min-width: 0; }
+
+.code { font-family: var(--mono); font-size: 15px; letter-spacing: 0.04em; padding: 2px 8px; border-radius: 6px; background: var(--teal-soft); color: var(--teal); white-space: nowrap; }
+.path { font-weight: 600; }
+.platforms { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.platform { border: 1px solid var(--line); border-radius: 16px; padding: 18px 20px; display: grid; gap: 8px; align-content: start; background: var(--surface); }
+
+dl.rules { display: grid; grid-template-columns: minmax(140px, 220px) 1fr; gap: 12px 20px; margin: 0; }
+dl.rules dt { font-weight: 700; }
+dl.rules dd { margin: 0; color: var(--muted); min-width: 0; }
+@media (max-width: 520px) { dl.rules { grid-template-columns: 1fr; gap: 2px; } dl.rules dd { margin-bottom: 12px; } }
+
+.cta { border-radius: 20px; padding: 28px; background: var(--ink); color: var(--on-ink); display: grid; gap: 14px; }
+.cta p { color: var(--on-ink-dim); }
+footer { border-top: 1px solid var(--line); padding-block: 24px 40px; font-size: 13px; }
+footer p { color: var(--muted); }
+@media (prefers-reduced-motion: no-preference) { .btn { transition: filter 0.15s, border-color 0.15s; } }
+</style>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand"><img src="data:image/png;base64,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" alt=""><span>postural<b>.</b>fit</span></div>
+    <div class="eyebrow">Programa universitário</div>
+    <h1>Um ano de <em>Pro</em> para quem estuda e ensina fisioterapia</h1>
+    <p class="lede">Cada aluno ou professor pede o próprio código com o e-mail da instituição, ativa no celular e usa o postural.fit completo durante um ano, sem pagar nada.</p>
+    <div class="actions">
+      <a class="btn primary" href="https://docs.google.com/forms/d/e/1FAIpQLSfmbp_o1miTPe2YIzMLSmimPviVpAwgsGnd5zM7FXJ9nbbreQ/viewform">Pedir meu código</a>
+      <a class="btn ghost" href="https://play.google.com/store/apps/details?id=fit.postural.app">Baixar no Google Play</a>
+    </div>
+    <div class="readout" aria-label="Exemplos de ângulos medidos no app">
+      <span>CVA <i>48,6°</i></span><span>Ombro D mais alto <i>2,2°</i></span><span>Ângulo Q E <i>15,1°</i></span><span>Retropé D <i>valgo 13,0°</i></span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section>
+    <h2>O que alunos e professores recebem</h2>
+    <div class="plans">
+      <div class="plan">
+        <span class="tag">Já no plano grátis</span>
+        <ul class="ticks">
+          <li>30 ângulos posturais por foto, com CVA, ângulo Q e inclinação pélvica</li>
+          <li>Pontos anatômicos marcados automaticamente, ajustáveis com o dedo</li>
+          <li>Goniometria por foto: ombro, cotovelo, quadril, joelho e tornozelo</li>
+          <li>Alinhamento do calcanhar: neutro, valgo ou varo</li>
+          <li>Mapa corporal com pontos de atenção de 1 a 10</li>
+          <li>Imagem de antes e depois pronta para o Instagram</li>
+          <li>Relatório em PDF, até 3 clientes</li>
+        </ul>
+      </div>
+      <div class="plan pro">
+        <span class="tag">Com o código: Pro por 1 ano</span>
+        <ul class="ticks">
+          <li>Clientes ilimitados, para a turma inteira e o estágio</li>
+          <li>Antes e depois lado a lado em todas as comparações</li>
+          <li>Evolução em gráficos de 3 a 6 exames</li>
+          <li>PDF com o nome e o logo da clínica-escola</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Como usar em aula</h2>
+    <div class="uses">
+      <div><h3>Prática de avaliação postural</h3><p class="muted">Os alunos fotografam colegas em vista anterior, lateral e posterior e discutem os ângulos que o app calcula.</p></div>
+      <div><h3>Clínica-escola e estágio</h3><p class="muted">Documente pacientes ao longo do semestre e mostre a evolução com antes e depois e com gráficos.</p></div>
+      <div><h3>Trabalhos e TCC</h3><p class="muted">Registros padronizados, com as mesmas vistas e os mesmos ângulos, exportados em PDF.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Como funciona</h2>
+    <ol class="steps">
+      <li><div><h3>Você pede o seu código</h3><p class="muted">Pelo <a href="https://docs.google.com/forms/d/e/1FAIpQLSfmbp_o1miTPe2YIzMLSmimPviVpAwgsGnd5zM7FXJ9nbbreQ/viewform">formulário de pedido</a>, com seu nome, instituição e curso, se você é aluno ou professor, e o seu e-mail institucional (por exemplo nome@universidade.edu.br). E-mails pessoais, como Gmail, Hotmail ou Outlook, não são aceitos. Professores podem divulgar o formulário para a turma.</p></div></li>
+      <li><div><h3>O código chega no seu e-mail institucional</h3><p class="muted">É um código pessoal que começa com EDU, no formato <span class="code">EDU·XXXXXX·27·XXXX</span>, e pode ser ativado até 31 de dezembro do ano indicado.</p></div></li>
+      <li><div><h3>Você ativa no seu celular</h3><p class="muted">Leva menos de um minuto. Veja o caminho abaixo.</p></div></li>
+    </ol>
+    <div class="platforms">
+      <div class="platform">
+        <h3>Android</h3>
+        <p class="muted"><span class="path">Ajustes › Assinar o Pro › Tenho um código universitário</span>. Digite o código e toque em Aplicar. Não pede cartão, e nada é cobrado depois do ano.</p>
+      </div>
+      <div class="platform">
+        <h3>iPhone</h3>
+        <p class="muted">A versão para iPhone chega em breve à App Store. Quem usa iPhone vai receber um código da App Store, que se ativa em Ajustes › Assinar o Pro › Resgatar código.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Regras do programa</h2>
+    <dl class="rules">
+      <dt>Para quem</dt><dd>Alunos e professores de cursos de fisioterapia, inclusive de clínicas-escola.</dd>
+      <dt>Duração</dt><dd>1 ano de Pro a partir da ativação em cada aparelho.</dd>
+      <dt>E-mail</dt><dd>O pedido é feito com o e-mail da instituição de ensino, e o código é enviado para ele. Pedidos com e-mail pessoal não são aceitos.</dd>
+      <dt>Validade do código</dt><dd>Pode ser ativado até 31 de dezembro do ano do código.</dd>
+      <dt>Uso</dt><dd>Um código por pessoa, para o seu próprio celular. O código é pessoal: não compartilhe nem publique.</dd>
+      <dt>Custo</dt><dd>Nenhum, para a instituição nem para alunos e professores.</dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>Privacidade em sala de aula</h2>
+    <ul class="ticks">
+      <li>Fotos, clientes e exames ficam no celular. Não há conta nem nuvem.</li>
+      <li>O consentimento de foto de cada pessoa fica registrado e aparece no relatório.</li>
+      <li>Os rostos são pixelados nos relatórios e nas imagens compartilhadas.</li>
+    </ul>
+  </section>
+
+  <section class="cta">
+    <h2>Estuda ou ensina fisioterapia?</h2>
+    <p>O pedido leva um minuto. Use o e-mail da sua instituição; o código chega nele.</p>
+    <div class="actions"><a class="btn primary" href="https://docs.google.com/forms/d/e/1FAIpQLSfmbp_o1miTPe2YIzMLSmimPviVpAwgsGnd5zM7FXJ9nbbreQ/viewform">Pedir meu código</a></div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>O postural.fit é uma ferramenta de documentação e ensino. Não é um dispositivo médico e não diagnostica, trata nem previne nenhuma condição. Os ângulos são estimativas a partir de pontos conferidos pelo profissional.</p>
+    <p><a href="../pt/">Site do postural.fit</a> · <a href="../avaliacao-postural/">Guia de avaliação postural</a> · <a href="../privacy/">Privacidade</a></p>
+  </div>
+</footer>
+</html>
