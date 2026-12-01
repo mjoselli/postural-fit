@@ -433,6 +433,7 @@ def page(l):
 <meta charset="utf-8">
 {_lang.redirect({k: v for k, v in home.items() if k != "en"}) if l == "en" else ""}
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-site-verification" content="sF-4rRnD4zgvqzTn12Y1xLIdrszvlnWG_DARsKVSl40">
 <title>{t["title"]}</title>
 <meta name="description" content="{t["desc"]}">
 <link rel="canonical" href="{url(l)}">
