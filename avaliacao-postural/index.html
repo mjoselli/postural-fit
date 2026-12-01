@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>App de avaliação postural por foto para fisioterapeutas | postural.fit</title>
+<meta name="description" content="Faça a avaliação postural por foto no celular: pontos anatômicos automáticos, 30 ângulos (CVA, ângulo Q, inclinação pélvica), antes e depois e relatório em PDF. Para fisioterapia, Pilates e RPG. Grátis no Android.">
+<link rel="canonical" href="https://mjoselli.github.io/postural-fit/avaliacao-postural/">
+<meta name="theme-color" content="#0B1F2A">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="App de avaliação postural por foto | postural.fit">
+<meta property="og:description" content="Pontos anatômicos automáticos, 30 ângulos posturais, antes e depois e relatório em PDF. Grátis no Android.">
+<meta property="og:url" content="https://mjoselli.github.io/postural-fit/avaliacao-postural/">
+<meta property="og:image" content="https://mjoselli.github.io/postural-fit/shots/pt/01.jpg">
+<link rel="icon" href="../icon.png">
+<link rel="apple-touch-icon" href="../icon.png">
+<link rel="stylesheet" href="../style.css">
+<style>
+  .hero h1 { max-width: 18ch; }
+  .hero .phones { display: flex; justify-content: center; gap: 20px; margin: 48px auto -120px; }
+  .hero .phones img { width: 240px; border-radius: 24px; box-shadow: 0 40px 100px rgba(0,0,0,.5); }
+  .hero .phones img + img { margin-top: 48px; }
+  @media (max-width: 560px) { .hero .phones img + img { display: none; } }
+  .prose { max-width: 46rem; }
+  .prose p { color: var(--muted); margin-bottom: 14px; }
+  .prose h3 { font-size: 1.15rem; margin: 28px 0 8px; }
+  ol.steps { list-style: none; counter-reset: s; padding: 0; display: grid; gap: 18px; max-width: 46rem; }
+  ol.steps li { counter-increment: s; display: grid; grid-template-columns: 40px 1fr; gap: 14px; }
+  ol.steps li::before { content: counter(s); width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center;
+    background: var(--teal); color: #fff; font-weight: 800; }
+  ol.steps p { color: var(--muted); }
+  .table-wrap { overflow-x: auto; max-width: 52rem; }
+  table { border-collapse: collapse; width: 100%; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; font-size: .97rem; }
+  th, td { text-align: left; padding: 12px 16px; border-top: 1px solid var(--line); vertical-align: top; }
+  th { background: rgba(45,212,191,.12); font-weight: 700; border-top: 0; }
+  td:first-child { font-weight: 600; white-space: nowrap; }
+  td { color: var(--muted); } td:first-child { color: var(--text); }
+  ul.check { list-style: none; padding: 0; display: grid; gap: 10px; max-width: 46rem; }
+  ul.check li { padding-left: 28px; position: relative; color: var(--muted); }
+  ul.check li::before { content: "✓"; position: absolute; left: 4px; color: var(--teal); font-weight: 800; }
+  .faq { max-width: 46rem; display: grid; gap: 10px; }
+  .faq details { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 16px 20px; }
+  .faq summary { font-weight: 700; cursor: pointer; }
+  .faq details p { color: var(--muted); margin-top: 10px; }
+  .gallery.six { grid-auto-columns: 200px; }
+  .cta-band { text-align: center; }
+  .cta-band .cta { margin-top: 20px; }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "postural.fit",
+  "operatingSystem": "Android",
+  "applicationCategory": "HealthApplication",
+  "inLanguage": ["pt-BR", "pt-PT", "en", "es", "fr", "de", "it", "nl", "pl"],
+  "description": "App de avaliação postural por foto para fisioterapeutas e profissionais do movimento: pontos anatômicos automáticos, ângulos posturais, comparação antes e depois e relatório em PDF.",
+  "url": "https://mjoselli.github.io/postural-fit/avaliacao-postural/",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=fit.postural.app",
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "O postural.fit faz diagnóstico?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Não. O app mede ângulos a partir de pontos que o profissional confere na foto e organiza a documentação. A interpretação clínica e qualquer decisão de tratamento são do profissional. Não é um dispositivo médico."}},
+    {"@type": "Question", "name": "Os ângulos são precisos?",
+     "acceptedAnswer": {"@type": "Answer", "text": "São estimativas em 2D que dependem da posição da câmera, da postura do cliente e dos pontos conferidos. Por isso o app guia a captura e mostra quando uma mudança entre exames está dentro do erro de medida (cerca de 5° para cabeça e pescoço e 3° para os demais ângulos)."}},
+    {"@type": "Question", "name": "Preciso de marcadores adesivos na pele?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Não é obrigatório. O app posiciona os pontos anatômicos automaticamente sobre a foto e você arrasta cada um para o lugar certo. Se você já usa marcadores, eles ajudam a conferir os pontos."}},
+    {"@type": "Question", "name": "Funciona sem internet?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Sim. A detecção dos pontos roda no próprio celular, e clientes, fotos e exames ficam no aparelho. Não há conta nem nuvem."}},
+    {"@type": "Question", "name": "Quanto custa?",
+     "acceptedAnswer": {"@type": "Answer", "text": "O plano gratuito inclui todos os tipos de exame, os ângulos, a goniometria por foto e o relatório em PDF, para até 3 clientes. O Pro libera clientes ilimitados, comparações, gráficos de evolução e o relatório com a marca da clínica, por R$ 14,90 por mês ou R$ 99,90 por ano, com 14 dias grátis no plano anual."}},
+    {"@type": "Question", "name": "Tem para iPhone?",
+     "acceptedAnswer": {"@type": "Answer", "text": "A versão para iPhone e iPad chega em breve à App Store. Hoje o app está disponível para Android no Google Play."}}
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="../"><img src="../mark.png" alt=""><span>postural<b>.</b>fit</span></a>
+      <div class="links"><a href="#como-fazer">Como fazer</a><a href="#angulos">Ângulos</a><a href="#precos">Preços</a><a href="#perguntas">Perguntas</a></div>
+    </nav>
+    <h1>App de <em>avaliação postural</em> por foto</h1>
+    <p class="lead">Fotografe o cliente, confira os pontos anatômicos marcados para você e tenha os ângulos posturais, o antes e depois e o relatório em PDF no celular. Para fisioterapeutas, instrutores de Pilates e profissionais de RPG e educação física.</p>
+    <a class="cta" href="https://play.google.com/store/apps/details?id=fit.postural.app&amp;referrer=utm_source%3Dsite%26utm_medium%3Dlanding%26utm_campaign%3Davaliacao-postural">Baixar grátis no Google Play</a>
+    <p class="note">Android · iPhone em breve · Sem conta, sem nuvem</p>
+    <div class="phones">
+      <img src="../shots/pt/01.jpg" alt="Avaliação postural por foto: pontos anatômicos marcados automaticamente na vista lateral" width="240" height="427">
+      <img src="../shots/pt/05.jpg" alt="Comparação de antes e depois da avaliação postural, lado a lado" width="240" height="427">
+    </div>
+  </div>
+</header>
+<div class="spacer"></div>
+
+<section id="o-que-e">
+  <div class="wrap prose">
+    <h2>O que é a avaliação postural por foto</h2>
+    <p>A avaliação postural por foto, também chamada de fotogrametria, registra o cliente em vistas padronizadas (de frente, de lado e de costas) e mede ângulos entre pontos anatômicos, como o trago da orelha, o acrômio, a espinha ilíaca anterossuperior (EIAS) e o maléolo. Comparada à observação a olho nu com o simetrógrafo, ela deixa um registro que pode ser medido, guardado e comparado na reavaliação.</p>
+    <p>Feita em papel, com régua e transferidor sobre a imagem, a fotogrametria leva tempo. O postural.fit faz esse trabalho no celular: posiciona os pontos automaticamente, deixa você conferir cada um e calcula os ângulos na hora.</p>
+    <p>É importante lembrar os limites: a foto é uma projeção em 2D, e o resultado depende da posição da câmera, da postura do cliente no momento e dos pontos marcados. Os ângulos apoiam o raciocínio clínico e a documentação; eles não substituem o exame físico nem fazem diagnóstico.</p>
+  </div>
+</section>
+
+<section id="como-fazer" style="padding-top:0">
+  <div class="wrap">
+    <h2>Como fazer a avaliação postural no postural.fit</h2>
+    <p class="sub">Uma avaliação de 4 vistas leva poucos minutos.</p>
+    <ol class="steps">
+      <li><div><h3>Cadastre o cliente e o consentimento</h3><p>Nome, sexo, altura e peso opcionais. O cliente assina o consentimento de uso das fotos na tela, e isso aparece no relatório.</p></div></li>
+      <li><div><h3>Escolha o exame e fotografe</h3><p>Rápido (só lateral), 2, 3 ou 4 vistas, além de goniometria, alinhamento do calcanhar e mapa de pontos de atenção. O disparo espera o celular ficar nivelado, e cada foto é salva na hora.</p></div></li>
+      <li><div><h3>Confira os pontos anatômicos</h3><p>Os pontos aparecem marcados automaticamente. Arraste para ajustar; os pontos em laranja são estimativas e pedem conferência. Na vista posterior, a coluna vai de C7 a L3.</p></div></li>
+      <li><div><h3>Veja os ângulos e gere o relatório</h3><p>O resumo destaca os ângulos acima dos limites que você define. O relatório em PDF sai com as fotos anotadas e o rosto pixelado.</p></div></li>
+      <li><div><h3>Reavalie e compare</h3><p>Coloque dois exames lado a lado para mostrar o antes e depois, ou acompanhe de 3 a 6 exames em gráficos.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="gallery six">
+      <img src="../shots/pt/01.jpg" alt="Pontos anatômicos marcados automaticamente em cada foto" loading="lazy">
+      <img src="../shots/pt/02.jpg" alt="30 ângulos posturais com destaques acima do limite" loading="lazy">
+      <img src="../shots/pt/03.jpg" alt="Alinhamento do calcanhar: ângulo do retropé, neutro, valgo ou varo" loading="lazy">
+      <img src="../shots/pt/05.jpg" alt="Antes e depois da avaliação postural lado a lado" loading="lazy">
+      <img src="../shots/pt/06.jpg" alt="Relatório de avaliação postural em PDF com a marca da clínica" loading="lazy">
+      <img src="../shots/pt/08.jpg" alt="Consentimento de fotos assinado, sem conta e sem nuvem" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section id="angulos">
+  <div class="wrap">
+    <h2>Ângulos e medidas da avaliação</h2>
+    <p class="sub">30 ângulos posturais nas vistas anterior, laterais e posterior, além de goniometria e retropé.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Medida</th><th>O que mostra</th></tr></thead>
+        <tbody>
+          <tr><td>Ângulo craniovertebral (CVA)</td><td>Posição da cabeça em relação a C7 na vista lateral; um valor menor indica a cabeça mais anteriorizada.</td></tr>
+          <tr><td>Inclinação e deslocamento da cabeça</td><td>Alinhamento dos olhos e da cabeça em relação à linha média, de frente e de costas.</td></tr>
+          <tr><td>Altura dos ombros</td><td>Diferença de altura entre os acrômios.</td></tr>
+          <tr><td>Inclinação pélvica</td><td>Alinhamento das EIAS de frente e relação entre EIAS e EIPS de lado.</td></tr>
+          <tr><td>Ângulo Q</td><td>Ângulo entre a linha EIAS–patela e a linha patela–tuberosidade da tíbia, em cada joelho.</td></tr>
+          <tr><td>Desvios do tronco</td><td>Deslocamento do tronco superior e médio em relação à pelve, na vista posterior.</td></tr>
+          <tr><td>Retropé</td><td>Ângulo do calcanhar de cada pé, classificado como neutro, valgo ou varo.</td></tr>
+          <tr><td>Goniometria por foto</td><td>Ombro, cotovelo, punho, quadril, joelho, tornozelo, pescoço e tronco, com a amplitude de movimento.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="sub" style="margin-top:16px;font-size:.92rem">Os limites que destacam um ângulo vêm com valores de referência e podem ser ajustados por você nos Ajustes, em qualquer plano.</p>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2>Dicas para fotos de avaliação postural</h2>
+    <p class="sub">A qualidade do resultado começa na foto.</p>
+    <ul class="check">
+      <li>Cerca de 3 m entre a câmera e o cliente. Marque no chão o lugar da câmera e o do cliente.</li>
+      <li>Câmera na altura do meio do tronco, de preferência num tripé, paralela à parede atrás do cliente e centralizada nele.</li>
+      <li>Pés afastados na largura do quadril, apontando para a frente, braços relaxados ao lado do corpo, olhando para a frente. Não corrija a postura.</li>
+      <li>Short e blusa justa ou top, para que ombros, cintura, quadris e joelhos fiquem visíveis. Cabelo longe das orelhas e do pescoço.</li>
+      <li>Uma parede lisa com luz uniforme. Evite contraluz forte de janela.</li>
+      <li>Mesma sala, montagem e roupa nas reavaliações, para que a comparação mostre o cliente e não a montagem.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="privacy">
+      <h2>Privacidade e <span class="hl">LGPD</span></h2>
+      <p>Clientes, fotos e exames ficam só no seu celular. Não há conta nem nuvem. O consentimento de uso das fotos fica registrado, e os rostos são pixelados nos relatórios e nas imagens compartilhadas.</p>
+      <div class="pills"><span>Sem conta</span><span>Sem nuvem</span><span>Consentimento assinado</span><span>Rosto pixelado</span><span>Funciona offline</span></div>
+      <p style="margin-top:20px"><a href="../privacy/" style="color:var(--lime)">Ler a política de privacidade (em inglês) →</a></p>
+    </div>
+  </div>
+</section>
+
+<section id="precos">
+  <div class="wrap center">
+    <h2>Comece grátis</h2>
+    <p class="sub">O plano gratuito já faz a avaliação postural completa. O Pro tira os limites e coloca a sua marca.</p>
+    <div class="plans">
+      <div class="plan">
+        <h3>Grátis</h3>
+        <div class="price">R$ 0</div>
+        <ul>
+          <li>Até 3 clientes</li>
+          <li>Todos os tipos de exame, ângulos e goniometria</li>
+          <li>Relatório em PDF</li>
+          <li>Uma comparação por cliente</li>
+        </ul>
+      </div>
+      <div class="plan pro">
+        <h3>Pro</h3>
+        <div class="price">R$ 14,90 <small>/ mês</small></div>
+        <p style="color:var(--muted)">ou R$ 99,90 / ano, com 14 dias grátis</p>
+        <ul>
+          <li>Clientes ilimitados</li>
+          <li>Antes e depois em todas as comparações</li>
+          <li>Evolução de 3 a 6 exames em gráficos</li>
+          <li>Relatório com o nome e o logo da clínica</li>
+        </ul>
+      </div>
+    </div>
+    <p class="sub" style="margin-top:16px;font-size:.9rem">Preços no Brasil pelo Google Play. Alunos e professores de fisioterapia podem pedir <a href="https://docs.google.com/forms/d/e/1FAIpQLSfmbp_o1miTPe2YIzMLSmimPviVpAwgsGnd5zM7FXJ9nbbreQ/viewform">um ano de Pro grátis</a>.</p>
+  </div>
+</section>
+
+<section id="perguntas" style="padding-top:0">
+  <div class="wrap">
+    <h2>Perguntas frequentes</h2>
+    <div class="faq">
+      <details><summary>O postural.fit faz diagnóstico?</summary><p>Não. O app mede ângulos a partir de pontos que o profissional confere na foto e organiza a documentação. A interpretação clínica e qualquer decisão de tratamento são do profissional. Não é um dispositivo médico.</p></details>
+      <details><summary>Os ângulos são precisos?</summary><p>São estimativas em 2D que dependem da posição da câmera, da postura do cliente e dos pontos conferidos. Por isso o app guia a captura e mostra quando uma mudança entre exames está dentro do erro de medida (cerca de 5° para cabeça e pescoço e 3° para os demais ângulos).</p></details>
+      <details><summary>Preciso de marcadores adesivos na pele?</summary><p>Não é obrigatório. O app posiciona os pontos anatômicos automaticamente sobre a foto e você arrasta cada um para o lugar certo. Se você já usa marcadores, eles ajudam a conferir os pontos.</p></details>
+      <details><summary>Funciona sem internet?</summary><p>Sim. A detecção dos pontos roda no próprio celular, e clientes, fotos e exames ficam no aparelho. Não há conta nem nuvem.</p></details>
+      <details><summary>Quanto custa?</summary><p>O plano gratuito inclui todos os tipos de exame, os ângulos, a goniometria por foto e o relatório em PDF, para até 3 clientes. O Pro libera clientes ilimitados, comparações, gráficos de evolução e o relatório com a marca da clínica, por R$ 14,90 por mês ou R$ 99,90 por ano, com 14 dias grátis no plano anual.</p></details>
+      <details><summary>Tem para iPhone?</summary><p>A versão para iPhone e iPad chega em breve à App Store. Hoje o app está disponível para Android no Google Play.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band" style="padding-top:0">
+  <div class="wrap">
+    <h2>Faça sua próxima avaliação postural no celular</h2>
+    <a class="cta" href="https://play.google.com/store/apps/details?id=fit.postural.app&amp;referrer=utm_source%3Dsite%26utm_medium%3Dlanding%26utm_campaign%3Davaliacao-postural">Baixar grátis no Google Play</a>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <p class="disclaimer wrap">O postural.fit é uma ferramenta de documentação e ensino. Não é um dispositivo médico e não diagnostica, trata nem previne nenhuma condição. Os ângulos são estimativas a partir de pontos conferidos pelo profissional. Procure sempre a orientação de um médico, além de usar este app, antes de tomar decisões médicas.</p>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 postural<span class="dot">.</span>fit</span>
+    <span>
+      <a href="../privacy/">Privacidade</a>
+      <a href="../support/">Suporte</a>
+      <a href="../">English</a>
+    </span>
+  </div>
+</footer>
+
+</body>
+</html>
