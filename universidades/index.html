@@ -2,6 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
+
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>postural.fit Universidades</title>
 <meta name="description" content="Cada aluno ou professor pede o próprio código com o e-mail da instituição, ativa no celular e usa o postural.fit completo durante um ano, sem pagar nada.">
@@ -221,4 +222,10 @@ footer p { color: var(--muted); }
     <p><a href="../university/" hreflang="en" lang="en">English</a> · <a href="../universidades/" hreflang="pt" lang="pt" aria-current="page">Português</a> · <a href="../es/universidades/" hreflang="es" lang="es">Español</a> · <a href="../fr/universites/" hreflang="fr" lang="fr">Français</a> · <a href="../de/hochschulen/" hreflang="de" lang="de">Deutsch</a> · <a href="../it/universita/" hreflang="it" lang="it">Italiano</a> · <a href="../nl/onderwijs/" hreflang="nl" lang="nl">Nederlands</a> · <a href="../pl/uczelnie/" hreflang="pl" lang="pl">Polski</a></p>
   </div>
 </footer>
+<script>
+document.addEventListener("click", function (e) {
+  var a = e.target.closest && e.target.closest("a[hreflang]");
+  if (a) try { localStorage.setItem("pf-lang", a.getAttribute("hreflang")); } catch (x) {}
+});
+</script>
 </html>

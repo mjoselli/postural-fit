@@ -2,6 +2,7 @@
 <html lang="pt">
 <head>
 <meta charset="utf-8">
+
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>postural.fit · Fotos de postura, ângulos e relatórios em PDF</title>
 <meta name="description" content="Documente a postura com fotos e acompanhe a evolução entre as sessões. Pontos marcados para você, 30 ângulos nas fotos, antes e depois e relatórios em PDF. Para fisioterapeutas, quiropraxistas, personal trainers e instrutores de Pilates. Tudo fica no seu aparelho.">
@@ -184,6 +185,11 @@
   </div>
   <div class="wrap langs"><a href="../" hreflang="en" lang="en">English</a><a href="../pt/" hreflang="pt" lang="pt" aria-current="page">Português</a><a href="../es/" hreflang="es" lang="es">Español</a><a href="../fr/" hreflang="fr" lang="fr">Français</a><a href="../de/" hreflang="de" lang="de">Deutsch</a><a href="../it/" hreflang="it" lang="it">Italiano</a><a href="../nl/" hreflang="nl" lang="nl">Nederlands</a><a href="../pl/" hreflang="pl" lang="pl">Polski</a></div>
 </footer>
-
+<script>
+document.addEventListener("click", function (e) {
+  var a = e.target.closest && e.target.closest("a[hreflang]");
+  if (a) try { localStorage.setItem("pf-lang", a.getAttribute("hreflang")); } catch (x) {}
+});
+</script>
 </body>
 </html>

@@ -3,6 +3,8 @@
 Run by _build.py (or on its own). Jekyll skips files starting with _, so these aren't published."""
 from pathlib import Path
 
+import _lang
+
 ROOT = Path(__file__).parent
 SITE = "https://mjoselli.github.io/postural-fit/"
 PLAY = "https://play.google.com/store/apps/details?id=fit.postural.app"
@@ -318,6 +320,7 @@ def page(l):
 <html lang="{lang_attr}">
 <head>
 <meta charset="utf-8">
+{_lang.redirect({k: up + PATH[k] for k in ORDER if k != "en"}) if l == "en" else ""}
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{t["title"]}</title>
 <meta name="description" content="{t["lede"]}">
@@ -416,6 +419,7 @@ def page(l):
     <p>{langs}</p>
   </div>
 </footer>
+{_lang.REMEMBER}
 </html>
 """
 

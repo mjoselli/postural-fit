@@ -3,6 +3,7 @@
 Edit the texts here, then run `python3 _build.py`. Jekyll skips files starting with _, so this isn't published."""
 import json
 import _build_uni
+import _lang
 from _build_uni import PATH as UNI_PATH
 from pathlib import Path
 
@@ -429,6 +430,7 @@ def page(l):
 <html lang="{l}">
 <head>
 <meta charset="utf-8">
+{_lang.redirect({k: v for k, v in home.items() if k != "en"}) if l == "en" else ""}
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{t["title"]}</title>
 <meta name="description" content="{t["desc"]}">
@@ -551,7 +553,7 @@ def page(l):
   </div>
   <div class="wrap langs">{langs}</div>
 </footer>
-
+{_lang.REMEMBER}
 </body>
 </html>
 """

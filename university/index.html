@@ -2,6 +2,21 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>
+(function () {
+  var t = {"pt": "../universidades/", "es": "../es/universidades/", "fr": "../fr/universites/", "de": "../de/hochschulen/", "it": "../it/universita/", "nl": "../nl/onderwijs/", "pl": "../pl/uczelnie/"};
+  if (/bot|crawl|spider|slurp|preview|lighthouse/i.test(navigator.userAgent)) return;
+  if (document.referrer.indexOf(location.origin + "/postural-fit/") === 0) return;
+  var saved = null;
+  try { saved = localStorage.getItem("pf-lang"); } catch (e) {}
+  var langs = saved ? [saved] : (navigator.languages || [navigator.language || ""]);
+  for (var i = 0; i < langs.length; i++) {
+    var c = String(langs[i]).slice(0, 2).toLowerCase();
+    if (c === "en") return;
+    if (t[c]) { location.replace(t[c] + location.hash); return; }
+  }
+})();
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>postural.fit for Universities</title>
 <meta name="description" content="Each student or teacher requests their own code with their institution's email, activates it on their phone and uses the full postural.fit for a year, free.">
@@ -221,4 +236,10 @@ footer p { color: var(--muted); }
     <p><a href="../university/" hreflang="en" lang="en" aria-current="page">English</a> · <a href="../universidades/" hreflang="pt" lang="pt">Português</a> · <a href="../es/universidades/" hreflang="es" lang="es">Español</a> · <a href="../fr/universites/" hreflang="fr" lang="fr">Français</a> · <a href="../de/hochschulen/" hreflang="de" lang="de">Deutsch</a> · <a href="../it/universita/" hreflang="it" lang="it">Italiano</a> · <a href="../nl/onderwijs/" hreflang="nl" lang="nl">Nederlands</a> · <a href="../pl/uczelnie/" hreflang="pl" lang="pl">Polski</a></p>
   </div>
 </footer>
+<script>
+document.addEventListener("click", function (e) {
+  var a = e.target.closest && e.target.closest("a[hreflang]");
+  if (a) try { localStorage.setItem("pf-lang", a.getAttribute("hreflang")); } catch (x) {}
+});
+</script>
 </html>
