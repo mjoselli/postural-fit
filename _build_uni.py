@@ -424,6 +424,7 @@ def page(l):
     <p>{t["disclaimer"]}</p>
     <p><a href="{up}{HOME[l]}">{t["site"]}</a>{extra} · <a href="{up}{_build_legal.PRIV[l]}">{t["privacy"]}</a></p>
     <p>{langs}</p>
+    <p>{_lang.social(l, " · ")}</p>
   </div>
 </footer>
 {_lang.REMEMBER}

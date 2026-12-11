@@ -486,7 +486,7 @@ def page(l, home_t):
     faq = [(q, a.replace("{PRICE}", g["price"])) for q, a in g["faq"]]
     alternates = "\n".join(f'<link rel="alternate" hreflang="{k}" href="{SITE}{PATH[k]}">' for k in ORDER)
     langs = "".join(f'<a href="{up}{PATH[k]}" hreflang="{k}" lang="{k}"' + (' aria-current="page"' if k == l else "") + f">{NAMES[k]}</a>" for k in ORDER)
-    app_ld = json.dumps({"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "postural.fit",
+    app_ld = json.dumps({"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "postural.fit", "sameAs": _lang.social_urls(l),
                          "operatingSystem": "Android", "applicationCategory": "HealthApplication", "inLanguage": l,
                          "description": g["og"], "url": SITE + PATH[l], "downloadUrl": PLAY,
                          "offers": {"@type": "Offer", "price": "0", "priceCurrency": CURRENCY.get(l, "USD")}}, ensure_ascii=False, indent=2)
@@ -679,6 +679,7 @@ def page(l, home_t):
     </span>
   </div>
   <div class="wrap langs">{langs}</div>
+  <div class="wrap langs">{_lang.social(l)}</div>
 </footer>
 {_lang.REMEMBER}
 </body>

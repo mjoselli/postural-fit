@@ -417,7 +417,7 @@ def page(l):
     play = f"{PLAY}&amp;hl={l}&amp;referrer=utm_source%3Dsite%26utm_medium%3Dhome_{l}"
     alternates = "\n".join(f'<link rel="alternate" hreflang="{k}" href="{url(k)}">' for k in ORDER)
     langs = "".join(f'<a href="{home[k]}" hreflang="{k}" lang="{k}"' + (' aria-current="page"' if k == l else "") + f">{NAMES[k]}</a>" for k in ORDER)
-    ld = json.dumps({"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "postural.fit",
+    ld = json.dumps({"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "postural.fit", "sameAs": _lang.social_urls(l),
                      "operatingSystem": "Android", "applicationCategory": "HealthApplication", "inLanguage": l,
                      "description": t["og"], "url": url(l), "downloadUrl": PLAY,
                      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, ensure_ascii=False, indent=2)
@@ -554,6 +554,7 @@ def page(l):
     </span>
   </div>
   <div class="wrap langs">{langs}</div>
+  <div class="wrap langs">{_lang.social(l)}</div>
 </footer>
 {_lang.REMEMBER}
 </body>

@@ -36,8 +36,27 @@ document.addEventListener("click", function (e) {{
 }});
 </script>"""
 
+# Social accounts: one per language (en is also used by the languages without their own account).
+SOCIAL = {
+    "en": ("postural.fit.app", "posturalfitapp"),
+    "pt": ("postural.fit.pt", "posturalfitpt"),
+    "es": ("postural.fit.es", "posturalfites"),
+}
+
+
+def social_urls(l: str) -> list:
+    ig, fb = SOCIAL.get(l, SOCIAL["en"])
+    return [f"https://www.instagram.com/{ig}/", f"https://www.facebook.com/{fb}", f"https://www.threads.com/@{ig}"]
+
+
+def social(l: str, sep: str = "") -> str:
+    """Footer links to this language's Instagram, Facebook and Threads."""
+    return sep.join(f'<a href="{u}" rel="me noopener" target="_blank">{n}</a>'
+                    for n, u in zip(("Instagram", "Facebook", "Threads"), social_urls(l)))
+
 
 if __name__ == "__main__":
+    assert "postural.fit.pt" in social("pt") and "posturalfites" in social("es") and "postural.fit.app" in social("de")
     s = redirect({"pt": "pt/"})
     assert '"pt": "pt/"' in s and "location.replace" in s and KEY in REMEMBER
     print("ok")

@@ -412,6 +412,7 @@ def page(l, kind, uni_path, guide_path, guide_label):
     </span>
   </div>
   <div class="wrap langs">{langs}</div>
+  <div class="wrap langs">{_lang.social(l)}</div>
 </footer>
 {_lang.REMEMBER}
 </body>
