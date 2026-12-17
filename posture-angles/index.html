@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>
+(function () {
+  var t = {"pt": "../angulos-posturais/", "es": "../es/angulos-posturales/"};
+  if (/bot|crawl|spider|slurp|preview|lighthouse/i.test(navigator.userAgent)) return;
+  if (document.referrer.indexOf(location.origin + "/postural-fit/") === 0) return;
+  var saved = null;
+  try { saved = localStorage.getItem("pf-lang"); } catch (e) {}
+  var langs = saved ? [saved] : (navigator.languages || [navigator.language || ""]);
+  for (var i = 0; i < langs.length; i++) {
+    var c = String(langs[i]).slice(0, 2).toLowerCase();
+    if (c === "en") return;
+    if (t[c]) { location.replace(t[c] + location.hash); return; }
+  }
+})();
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>5 posture angles to measure from a photo: CVA, pelvic tilt, Q-angle, shoulders, rearfoot | postural.fit</title>
+<meta name="description" content="How to measure the craniovertebral angle (CVA), sagittal pelvic tilt, Q-angle, shoulder level and rearfoot angle from posture photos: landmarks, view, what the number shows, and how postural.fit measures each one.">
+<link rel="canonical" href="https://mjoselli.github.io/postural-fit/posture-angles/">
+<link rel="alternate" hreflang="en" href="https://mjoselli.github.io/postural-fit/posture-angles/">
+<link rel="alternate" hreflang="pt" href="https://mjoselli.github.io/postural-fit/angulos-posturais/">
+<link rel="alternate" hreflang="es" href="https://mjoselli.github.io/postural-fit/es/angulos-posturales/">
+<link rel="alternate" hreflang="x-default" href="https://mjoselli.github.io/postural-fit/posture-angles/">
+<meta name="theme-color" content="#0B1F2A">
+<meta property="og:type" content="article">
+<meta property="og:title" content="5 posture angles to measure from a photo: CVA, pelvic tilt, Q-angle, shoulders, rearfoot">
+<meta property="og:description" content="How to measure the craniovertebral angle (CVA), sagittal pelvic tilt, Q-angle, shoulder level and rearfoot angle from posture photos: landmarks, view, what the number shows, and how postural.fit measures each one.">
+<meta property="og:url" content="https://mjoselli.github.io/postural-fit/posture-angles/">
+<meta property="og:image" content="https://mjoselli.github.io/postural-fit/social/2026-12-17-angulos/en/1.jpg">
+<link rel="icon" href="../icon.png">
+<link rel="apple-touch-icon" href="../icon.png">
+<link rel="stylesheet" href="../style.css">
+<style>
+  .article { max-width: 46rem; }
+  .article p, .article li { color: var(--muted); }
+  .article p { margin-bottom: 14px; }
+  .article h2 { margin-top: 56px; }
+  .article .view { color: var(--lime); font-weight: 700; margin: -6px 0 14px; }
+  .article figure { margin: 20px 0 24px; }
+  .article figure img { width: 100%; max-width: 420px; border-radius: 20px; display: block; }
+  .article dl { display: grid; grid-template-columns: max-content 1fr; gap: 8px 16px; margin: 0 0 16px; }
+  .article dt { font-weight: 700; } .article dd { margin: 0; color: var(--muted); }
+  .article ol.toc { padding-left: 1.2rem; display: grid; gap: 6px; }
+  .cta-band { text-align: center; }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "5 posture angles worth measuring from a photo",
+  "description": "How to measure the craniovertebral angle (CVA), sagittal pelvic tilt, Q-angle, shoulder level and rearfoot angle from posture photos: landmarks, view, what the number shows, and how postural.fit measures each one.",
+  "inLanguage": "en",
+  "url": "https://mjoselli.github.io/postural-fit/posture-angles/",
+  "image": "https://mjoselli.github.io/postural-fit/social/2026-12-17-angulos/en/1.jpg",
+  "datePublished": "2026-12-17",
+  "author": {
+    "@type": "Organization",
+    "name": "postural.fit",
+    "url": "https://mjoselli.github.io/postural-fit/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "postural.fit",
+    "sameAs": [
+      "https://www.instagram.com/postural.fit.app/",
+      "https://www.facebook.com/posturalfitapp",
+      "https://www.threads.com/@postural.fit.app"
+    ]
+  }
+}
+</script>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="../"><img src="../mark.png" alt=""><span>postural<b>.</b>fit</span></a>
+      <details class="lang"><summary aria-label="Language">🌐 EN</summary><div><a href="../posture-angles/" hreflang="en" lang="en" aria-current="page">English</a><a href="../angulos-posturais/" hreflang="pt" lang="pt">Português</a><a href="../es/angulos-posturales/" hreflang="es" lang="es">Español</a></div></details>
+    </nav>
+    <h1>5 posture angles worth measuring <em>from a photo</em></h1>
+    <p class="lead">Writing “forward head” in the notes doesn't show progress. A number does. These five angles come straight from posture photos and can be compared session by session.</p>
+  </div>
+</header>
+
+<section>
+  <div class="wrap article">
+    <h3>In this article</h3>
+    <ol class="toc">
+      <li><a href="#cva">Craniovertebral angle (CVA)</a></li>
+      <li><a href="#pelvic-tilt">Sagittal pelvic tilt</a></li>
+      <li><a href="#q-angle">Q-angle</a></li>
+      <li><a href="#shoulder-level">Shoulder level</a></li>
+      <li><a href="#rearfoot">Rearfoot angle</a></li>
+    </ol>
+    <h2 id="cva">1. Craniovertebral angle (CVA)</h2>
+    <p class="view">Side view</p>
+    <figure><img src="../social/2026-12-17-angulos/en/2.jpg" alt="Craniovertebral angle (CVA): C7 spinous process and the tragus of the ear." width="420" height="525" loading="lazy"></figure>
+    <dl><dt>Landmarks</dt><dd>C7 spinous process and the tragus of the ear.</dd><dt>What it shows</dt><dd>The angle between the line from C7 to the tragus and the horizontal. The smaller the angle, the further forward the head sits.</dd><dt>In postural.fit</dt><dd>Measured on each side photo and averaged when there are two. Flagged below 50° by default; cut-offs in the literature range from about 48° to 53°, and you can set your own in Settings.</dd></dl>
+    <p>💡 Keep the camera at mid-torso height and the client in a relaxed stance: correcting the posture for the photo changes the CVA more than anything else.</p>
+    <h2 id="pelvic-tilt">2. Sagittal pelvic tilt</h2>
+    <p class="view">Side view</p>
+    <figure><img src="../social/2026-12-17-angulos/en/3.jpg" alt="Sagittal pelvic tilt: ASIS and PSIS." width="420" height="525" loading="lazy"></figure>
+    <dl><dt>Landmarks</dt><dd>ASIS and PSIS.</dd><dt>What it shows</dt><dd>The line from PSIS to ASIS against the horizontal. Positive when the ASIS is lower than the PSIS (anterior tilt), negative when it is higher (posterior tilt).</dd><dt>In postural.fit</dt><dd>Shown for reference only, without a flag: the value depends on each person's pelvic anatomy, so it is most useful compared with the same client over time.</dd></dl>
+    <p>💡 The ASIS and PSIS aren't visible in a photo, so you place them by hand. Palpate and mark them with a small sticker before the photo.</p>
+    <h2 id="q-angle">3. Q-angle</h2>
+    <p class="view">Front view</p>
+    <figure><img src="../social/2026-12-17-angulos/en/4.jpg" alt="Q-angle: ASIS, centre of the patella and tibial tuberosity." width="420" height="525" loading="lazy"></figure>
+    <dl><dt>Landmarks</dt><dd>ASIS, centre of the patella and tibial tuberosity.</dd><dt>What it shows</dt><dd>The angle between the line from the ASIS to the centre of the patella and the line from the patella to the tibial tuberosity. Positive towards valgus, negative towards varus.</dd><dt>In postural.fit</dt><dd>Measured for each knee on the front photo, for reference only.</dd></dl>
+    <p>💡 Feet hip-width apart and pointing forward: turned-out feet change the Q-angle. Shorts that leave the knees and the tibial tuberosity visible.</p>
+    <h2 id="shoulder-level">4. Shoulder level</h2>
+    <p class="view">Front view (and back view)</p>
+    <figure><img src="../social/2026-12-17-angulos/en/5.jpg" alt="Shoulder level: Right and left AC joint, at the lateral edge of the shoulder." width="420" height="525" loading="lazy"></figure>
+    <dl><dt>Landmarks</dt><dd>Right and left AC joint, at the lateral edge of the shoulder.</dd><dt>What it shows</dt><dd>The tilt of the line between the two shoulders against the horizontal. A few degrees already show up clearly in a before and after.</dd><dt>In postural.fit</dt><dd>Measured on the front and back photos. Flagged from 2° by default.</dd></dl>
+    <p>💡 Phone level and square to the wall: a tilted phone tilts every frontal angle. postural.fit's shutter waits until the phone is level.</p>
+    <h2 id="rearfoot">5. Rearfoot angle</h2>
+    <p class="view">Back view, lower legs</p>
+    <figure><img src="../social/2026-12-17-angulos/en/6.jpg" alt="Rearfoot angle: Middle of the calf, the Achilles tendon and the heel." width="420" height="525" loading="lazy"></figure>
+    <dl><dt>Landmarks</dt><dd>Middle of the calf, the Achilles tendon and the heel.</dd><dt>What it shows</dt><dd>The bend of the line from the calf through the Achilles tendon to the heel. Positive is valgus, negative is varus.</dd><dt>In postural.fit</dt><dd>Measured for each foot on a close-up of the lower legs from behind. Read as neutral from −2° to 6° (valgus limit editable in Settings), because a few degrees of valgus are normal when standing.</dd></dl>
+    <p>💡 Phone on the floor or a low tripod, 40–60 cm behind the heels, barefoot or on insoles, trousers rolled up to mid-calf.</p>
+    <h2>Why measure instead of describe</h2>
+    <p>A description like “anterior pelvic tilt” can't tell you whether session 8 is better than session 1. An angle measured the same way each time can.</p>
+    <p>Photo angles are 2D estimates: camera height, distance and where the points sit all change the number. What makes them useful is repeating the photo the same way and comparing the same client with themselves.</p>
+    <p>For the full setup (distance, camera height, clothing, background), see the <a href="../posture-assessment/">Posture assessment guide</a>.</p>
+  </div>
+</section>
+
+<section class="cta-band" style="padding-top:0">
+  <div class="wrap">
+    <h2>Measure all five in one exam</h2>
+    <p class="sub" style="margin:0 auto">postural.fit places the anatomical points on each photo, lets you drag them into place, and calculates these five angles along with 25 more, a before and after comparison, and a PDF report. Free on Android.</p>
+    <a class="cta" href="https://play.google.com/store/apps/details?id=fit.postural.app&amp;hl=en&amp;referrer=utm_source%3Dsite%26utm_medium%3Dangles_en">Get it free on Google Play</a>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <p class="disclaimer wrap">Angles are estimates based on points the professional checks. postural.fit is a documentation and education tool. It is not a medical device and does not diagnose, treat or prevent any condition. Always seek a doctor's advice in addition to using this app and before making any medical decisions.</p>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 postural<span class="dot">.</span>fit</span>
+    <span>
+      <a href="../privacy/">Privacy</a>
+      <a href="../support/">Support</a>
+      <a href="../posture-assessment/">Posture assessment guide</a>
+      <a href="../university/">A year of Pro for universities</a>
+    </span>
+  </div>
+  <div class="wrap langs"><a href="../posture-angles/" hreflang="en" lang="en" aria-current="page">English</a><a href="../angulos-posturais/" hreflang="pt" lang="pt">Português</a><a href="../es/angulos-posturales/" hreflang="es" lang="es">Español</a></div>
+  <div class="wrap langs"><a href="https://www.instagram.com/postural.fit.app/" rel="me noopener" target="_blank">Instagram</a><a href="https://www.facebook.com/posturalfitapp" rel="me noopener" target="_blank">Facebook</a><a href="https://www.threads.com/@postural.fit.app" rel="me noopener" target="_blank">Threads</a></div>
+</footer>
+<script>
+document.addEventListener("click", function (e) {
+  var a = e.target.closest && e.target.closest("a[hreflang]");
+  if (a) try { localStorage.setItem("pf-lang", a.getAttribute("hreflang")); } catch (x) {}
+});
+</script>
+</body>
+</html>

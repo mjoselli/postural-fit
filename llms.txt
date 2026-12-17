@@ -15,6 +15,7 @@ Key facts:
 
 - [Home](https://mjoselli.github.io/postural-fit/): features, screenshots, promo video and pricing
 - [Posture assessment guide](https://mjoselli.github.io/postural-fit/posture-assessment/): what photo-based posture assessment is, how to do it in the app, angles measured, photo tips and FAQ
+- [5 posture angles to measure from a photo](https://mjoselli.github.io/postural-fit/posture-angles/): CVA, sagittal pelvic tilt, Q-angle, shoulder level and rearfoot angle: landmarks, view, what each shows and how the app measures it (also in [Portuguese](https://mjoselli.github.io/postural-fit/angulos-posturais/) and [Spanish](https://mjoselli.github.io/postural-fit/es/angulos-posturales/))
 - [University programme](https://mjoselli.github.io/postural-fit/university/): one year of Pro for physical therapy students and teachers
 - [Privacy policy](https://mjoselli.github.io/postural-fit/privacy/)
 - [Support](https://mjoselli.github.io/postural-fit/support/)

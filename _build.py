@@ -5,6 +5,7 @@ import json
 import _build_uni
 import _lang
 import _build_legal
+import _build_angles
 import _build_guide
 from _build_uni import PATH as UNI_PATH
 from pathlib import Path
@@ -572,4 +573,5 @@ if __name__ == "__main__":
         print("wrote", out.relative_to(ROOT))
     _build_uni.build()
     _build_guide.build(T)
+    _build_angles.build(T)
     _build_legal.build(_build_uni.PATH, _build_uni.GUIDE, _build_uni.GUIDE_LABEL)

@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 
 import _lang
+import _build_angles
 import _build_legal
 from _build_uni import GUIDE as PATH, GUIDE_LABEL as LABEL, PATH as UNI_PATH
 
@@ -504,6 +505,9 @@ def page(l, home_t):
     faqs = "\n".join(f"      <details><summary>{q}</summary><p>{a}</p></details>" for q, a in faq)
     f1, _, f3 = h["foot"]
     head_js = _lang.redirect({k: up + PATH[k] for k in ORDER if k != "en"}) + "\n" if l == "en" else ""
+    # The 5-angles article exists in en/pt/es only.
+    more = (f'\n    <p class="sub" style="font-size:.92rem"><a href="{up}{_build_angles.PATH[l]}">{_build_angles.A[l]["h1"].replace("<em>", "").replace("</em>", "")} →</a></p>'
+            if l in _build_angles.PATH else "")
     return f"""<!doctype html>
 <html lang="{"pt-BR" if l == "pt" else l}">
 <head>
@@ -598,7 +602,7 @@ def page(l, home_t):
         </tbody>
       </table>
     </div>
-    <p class="sub" style="margin-top:16px;font-size:.92rem">{g["ang_note"]}</p>
+    <p class="sub" style="margin-top:16px;font-size:.92rem">{g["ang_note"]}</p>{more}
   </div>
 </section>
 
