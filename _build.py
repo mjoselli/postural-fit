@@ -402,7 +402,8 @@ def captions():
     spec = importlib.util.spec_from_file_location("compose", p)
     c = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(c)
-    slides = [c.ANDROID_SWAP.get(n, (n, x)) for n, x in c.SLIDES if n not in c.ANDROID_SKIP]
+    # The site's images are the Play set from before the video slides (2.0); once they're replaced: c.android_slides().
+    slides = [c.ANDROID_SWAP.get(n, (n, x)) for n, x in c.SLIDES if n != "10-goniometry-photo"]
     for l in ORDER[1:]:
         T[l]["alts"] = [slides[int(n) - 1][1][l][0].replace("*", "") for n in GALLERY]
 
