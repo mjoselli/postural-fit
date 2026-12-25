@@ -1,13 +1,13 @@
 # postural.fit
 
-> postural.fit is a posture assessment app for physical therapists, chiropractors, osteopaths, Pilates instructors and personal trainers. It places anatomical points on posture photos automatically, lets the professional check them, and turns them into 30 posture angles, joint angles, heel (rearfoot) alignment, before-and-after comparisons and PDF reports. Client data stays on the device: no account, no cloud. Available free on Android (Google Play); iPhone and iPad coming soon. It is a documentation and education tool, not a medical device, and does not diagnose, treat or prevent any condition.
+> postural.fit is a posture assessment app for physical therapists, chiropractors, osteopaths, Pilates instructors and personal trainers. It places anatomical points on posture photos automatically, lets the professional check them, and turns them into 30 posture angles, joint angles, heel (rearfoot) alignment, before-and-after comparisons and PDF reports. Client data stays on the device: no account; an optional encrypted backup to the user's Google account on Android is off by default. Available free on Android (Google Play); iPhone and iPad coming soon. It is a documentation and education tool, not a medical device, and does not diagnose, treat or prevent any condition.
 
 Key facts:
 
 - Exams: Quick (side view only), 2, 3 or 4 views (front, right side, back, left side); joint angles from photos; heel alignment; focus areas on a body map rated 1 to 10.
 - Measures include the craniovertebral angle (CVA), head tilt and shift, shoulder height, pelvic tilt, Q-angle, trunk shifts and rearfoot angle (neutral, valgus or varus). Angles are 2D estimates based on points the professional checks.
 - Reports: PDF in English, Portuguese, Spanish, French, German, Italian, Dutch or Polish, with faces pixelated by default and backgrounds removed.
-- Privacy: clients sign photo consent on screen; landmark detection runs on the device; nothing is uploaded unless the user shares it.
+- Privacy: clients sign photo consent on screen; landmark detection runs on the device; nothing is uploaded unless the user shares it or turns on the optional backup.
 - Pricing: free for up to 3 clients with every exam type and reports; Pro adds unlimited clients and comparisons, trend charts and clinic branding, monthly or yearly (the yearly plan has a 14-day free trial).
 - University programme: physical therapy students and teachers get one year of Pro free with a personal code requested with their institution's email.
 

@@ -65,7 +65,7 @@ T = {
     ("Moving to a new phone", ["On Android, turn on the backup in the app's Settings before you switch: client records, exams and measurements come back when you install the app on the new phone with the same Google account. It needs a screen lock and Google backup turned on in Android's settings. Photos and videos are not in that backup, so share the reports you need as PDFs too.",
                                "On iPhone and iPad, the data moves with your iCloud or computer backup when you restore it to a new device. Deleting the app deletes the data."]),
     ("Landmarks look wrong", ["Automatic points are a starting point. Use good light, a plain background and a full-body photo with the camera level, then drag any point to the right spot before reading the measurements."]),
-    ("Privacy", ["Your clients' data never leaves your device unless you share it. See the <a {PRIV}>privacy policy</a>."]),
+    ("Privacy", ["Your clients' data never leaves your device unless you share it or turn on backup. See the <a {PRIV}>privacy policy</a>."]),
   ],
 ),
 "pt": dict(
@@ -111,7 +111,7 @@ T = {
     ("Trocar de celular", ["No Android, ligue o backup nos Ajustes do app antes de trocar: os cadastros, os exames e as medidas voltam quando você instala o app no celular novo com a mesma conta do Google. Ele exige bloqueio de tela e o backup do Google ligado nos ajustes do Android. Fotos e vídeos não entram nesse backup, então compartilhe também em PDF os relatórios de que precisar.",
                            "No iPhone e no iPad, os dados vão junto com o backup do iCloud ou do computador quando você o restaura num aparelho novo. Apagar o app apaga os dados."]),
     ("Os pontos parecem errados", ["Os pontos automáticos são um ponto de partida. Use boa luz, um fundo liso e uma foto do corpo inteiro com a câmera nivelada, e arraste qualquer ponto para o lugar certo antes de ler as medidas."]),
-    ("Privacidade", ["Os dados dos seus clientes nunca saem do seu aparelho, a não ser que você os compartilhe. Veja a <a {PRIV}>política de privacidade</a>."]),
+    ("Privacidade", ["Os dados dos seus clientes nunca saem do seu aparelho, a não ser que você os compartilhe ou ative o backup. Veja a <a {PRIV}>política de privacidade</a>."]),
   ],
 ),
 "es": dict(
@@ -157,7 +157,7 @@ T = {
     ("Cambiar de teléfono", ["En Android, activa la copia de seguridad en los Ajustes de la app antes de cambiar: los registros, las evaluaciones y las medidas vuelven cuando instalas la app en el teléfono nuevo con la misma cuenta de Google. Necesita un bloqueo de pantalla y la copia de Google activada en los ajustes de Android. Las fotos y los vídeos no se incluyen, así que comparte también en PDF los informes que necesites.",
                              "En iPhone y iPad, los datos pasan con la copia de seguridad de iCloud o de la computadora cuando la restauras en un dispositivo nuevo. Borrar la app borra los datos."]),
     ("Los puntos se ven mal", ["Los puntos automáticos son un punto de partida. Usa buena luz, un fondo liso y una foto de cuerpo entero con la cámara nivelada, y arrastra cualquier punto a su lugar antes de leer las medidas."]),
-    ("Privacidad", ["Los datos de tus pacientes nunca salen de tu dispositivo a menos que los compartas. Consulta la <a {PRIV}>política de privacidad</a>."]),
+    ("Privacidad", ["Los datos de tus pacientes nunca salen de tu dispositivo a menos que los compartas o actives la copia de seguridad. Consulta la <a {PRIV}>política de privacidad</a>."]),
   ],
 ),
 "fr": dict(
@@ -203,7 +203,7 @@ T = {
     ("Changer de téléphone", ["Sur Android, activez la sauvegarde dans les Réglages de l'appli avant de changer : les fiches, les examens et les mesures reviennent lorsque vous installez l'appli sur le nouveau téléphone avec le même compte Google. Il faut un verrouillage d'écran et la sauvegarde Google activée dans les réglages d'Android. Les photos et les vidéos n'y figurent pas : partagez aussi en PDF les rapports dont vous avez besoin.",
                               "Sur iPhone et iPad, les données suivent votre sauvegarde iCloud ou ordinateur lorsque vous la restaurez sur un nouvel appareil. Supprimer l'appli efface les données."]),
     ("Les repères semblent faux", ["Les repères automatiques sont un point de départ. Utilisez une bonne lumière, un fond uni et une photo en pied avec l'appareil de niveau, puis faites glisser chaque repère au bon endroit avant de lire les mesures."]),
-    ("Confidentialité", ["Les données de vos patients ne quittent jamais votre appareil, sauf si vous les partagez. Voir la <a {PRIV}>politique de confidentialité</a>."]),
+    ("Confidentialité", ["Les données de vos patients ne quittent jamais votre appareil, sauf si vous les partagez ou activez la sauvegarde. Voir la <a {PRIV}>politique de confidentialité</a>."]),
   ],
 ),
 "de": dict(
@@ -249,7 +249,7 @@ T = {
     ("Neues Smartphone", ["Schalten Sie unter Android vor dem Wechsel die Datensicherung in den Einstellungen der App ein: Klientendaten, Untersuchungen und Messwerte kommen zurück, wenn Sie die App mit demselben Google-Konto auf dem neuen Smartphone installieren. Dafür müssen eine Displaysperre eingerichtet und die Google-Sicherung in den Android-Einstellungen aktiviert sein. Fotos und Videos sind nicht enthalten; teilen Sie die benötigten Berichte daher auch als PDF.",
                           "Auf iPhone und iPad wandern die Daten mit dem iCloud- oder Computer-Backup mit, wenn Sie es auf einem neuen Gerät wiederherstellen. Das Löschen der App löscht die Daten."]),
     ("Die Punkte sitzen falsch", ["Die automatischen Punkte sind ein Ausgangspunkt. Sorgen Sie für gutes Licht, einen ruhigen Hintergrund und ein Ganzkörperfoto mit geradem Gerät, und ziehen Sie jeden Punkt an die richtige Stelle, bevor Sie die Messwerte ablesen."]),
-    ("Datenschutz", ["Die Daten Ihrer Klienten verlassen Ihr Gerät nie, es sei denn, Sie teilen sie. Siehe die <a {PRIV}>Datenschutzerklärung</a>."]),
+    ("Datenschutz", ["Die Daten Ihrer Klienten verlassen Ihr Gerät nie, es sei denn, Sie teilen sie oder aktivieren das Backup. Siehe die <a {PRIV}>Datenschutzerklärung</a>."]),
   ],
 ),
 "it": dict(
@@ -295,7 +295,7 @@ T = {
     ("Cambiare telefono", ["Su Android, attiva il backup nelle Impostazioni dell'app prima di cambiare: schede, valutazioni e misure tornano quando installi l'app sul nuovo telefono con lo stesso account Google. Servono un blocco schermo e il backup Google attivo nelle impostazioni di Android. Foto e video non sono inclusi, quindi condividi anche in PDF i referti che ti servono.",
                            "Su iPhone e iPad, i dati seguono il backup iCloud o del computer quando lo ripristini su un nuovo dispositivo. Eliminare l'app elimina i dati."]),
     ("I punti sembrano sbagliati", ["I punti automatici sono un punto di partenza. Usa una buona luce, uno sfondo uniforme e una foto a figura intera con la fotocamera in bolla, poi trascina ogni punto al posto giusto prima di leggere le misure."]),
-    ("Privacy", ["I dati dei tuoi clienti non escono mai dal tuo dispositivo, a meno che tu non li condivida. Vedi l'<a {PRIV}>informativa sulla privacy</a>."]),
+    ("Privacy", ["I dati dei tuoi clienti non escono mai dal tuo dispositivo, a meno che tu non li condivida o attivi il backup. Vedi l'<a {PRIV}>informativa sulla privacy</a>."]),
   ],
 ),
 "nl": dict(
@@ -341,7 +341,7 @@ T = {
     ("Overstappen op een nieuwe telefoon", ["Zet op Android de back-up aan bij Instellingen in de app voordat je overstapt: cliëntgegevens, onderzoeken en metingen komen terug als je de app met hetzelfde Google-account op de nieuwe telefoon installeert. Daarvoor zijn een schermvergrendeling en Google-back-up in de Android-instellingen nodig. Foto's en video's worden niet meegenomen, dus deel de rapporten die je nodig hebt ook als pdf.",
                                             "Op iPhone en iPad gaan de gegevens mee met de back-up via iCloud of de computer als je die op een nieuw apparaat terugzet. De app verwijderen verwijdert de gegevens."]),
     ("De punten kloppen niet", ["De automatische punten zijn een startpunt. Zorg voor goed licht, een rustige achtergrond en een foto van het hele lichaam met de camera waterpas, en sleep elk punt naar de juiste plek voordat je de metingen afleest."]),
-    ("Privacy", ["De gegevens van je cliënten verlaten je apparaat nooit, tenzij je ze deelt. Zie het <a {PRIV}>privacybeleid</a>."]),
+    ("Privacy", ["De gegevens van je cliënten verlaten je apparaat nooit, tenzij je ze deelt of de back-up aanzet. Zie het <a {PRIV}>privacybeleid</a>."]),
   ],
 ),
 "pl": dict(
@@ -387,7 +387,7 @@ T = {
     ("Zmiana telefonu", ["Na Androidzie przed zmianą włącz kopię zapasową w Ustawieniach aplikacji: karty klientów, badania i pomiary wrócą, gdy zainstalujesz aplikację na nowym telefonie z tym samym kontem Google. Potrzebna jest blokada ekranu i kopia zapasowa Google włączona w ustawieniach Androida. Zdjęcia i filmy nie są uwzględniane, dlatego potrzebne raporty udostępnij też jako PDF.",
                          "Na iPhonie i iPadzie dane przenoszą się z kopią zapasową iCloud lub komputera, gdy przywrócisz ją na nowym urządzeniu. Usunięcie aplikacji usuwa dane."]),
     ("Punkty są w złym miejscu", ["Automatyczne punkty to punkt wyjścia. Zadbaj o dobre światło, gładkie tło i zdjęcie całej sylwetki z wypoziomowanym aparatem, a przed odczytaniem pomiarów przeciągnij każdy punkt na właściwe miejsce."]),
-    ("Prywatność", ["Dane Twoich klientów nigdy nie opuszczają urządzenia, chyba że je udostępnisz. Zobacz <a {PRIV}>politykę prywatności</a>."]),
+    ("Prywatność", ["Dane Twoich klientów nigdy nie opuszczają urządzenia, chyba że je udostępnisz lub włączysz kopię zapasową. Zobacz <a {PRIV}>politykę prywatności</a>."]),
   ],
 ),
 }
